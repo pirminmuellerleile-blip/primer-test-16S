@@ -1,0 +1,7 @@
+categories=drinking host sewage surface
+mm=0 2
+strict5=0
+strict3=0
+evaluable=amplicon with <= 5 mismatches per primer
+ref=data/offtarget/freshwater_ref.fa
+primers=input/primers_pairs.tsv

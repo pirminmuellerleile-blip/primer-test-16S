@@ -1,0 +1,705 @@
+Primer name F	Primer name rev	Mismatches	Species	Status	Confused with (targets)	Freshwater: other genus	Freshwater: same genus, other species	Freshwater: unclear	Freshwater: same species (n)	Copies amplified
+27F	534R	0	Acinetobacter baumannii	no amplicon	-	-	-	-	0	0/6
+27F	534R	0	Bacillus anthracis	covered only: targets + freshwater	Bacillus cereus	-	Bacillus tropicus (1); Bacillus pacificus (1)	Bacillus (unnamed) (1)	0	11/11
+27F	534R	0	Bacillus cereus	covered only: targets + freshwater	Bacillus anthracis	-	Bacillus tropicus (1); Bacillus pacificus (1)	Bacillus (unnamed) (1)	0	13/13
+27F	534R	0	Brucella abortus	covered only: targets	Brucella suis	-	-	-	0	3/3
+27F	534R	0	Brucella suis	covered only: targets	Brucella abortus	-	-	-	0	3/3
+27F	534R	0	Burkholderia pseudomallei	resolved	-	-	-	-	10	4/4
+27F	534R	0	Campylobacter coli	resolved	-	-	-	-	1	3/3
+27F	534R	0	Campylobacter jejuni	resolved	-	-	-	-	12	3/3
+27F	534R	0	Clostridioides difficile	resolved, check	-	-	-	Clostridioides (unnamed) (1)	10	12/12
+27F	534R	0	Clostridium botulinum	resolved	-	-	-	-	0	9/9
+27F	534R	0	Clostridium perfringens	resolved	-	-	-	-	2	10/10
+27F	534R	0	Coxiella burnetii	no amplicon	-	-	-	-	0	0/1
+27F	534R	0	Enterococcus durans	resolved	-	-	-	-	0	6/6
+27F	534R	0	Enterococcus faecalis	resolved	-	-	-	-	13	4/4
+27F	534R	0	Enterococcus faecium	resolved	-	-	-	-	33	6/6
+27F	534R	0	Enterococcus hirae	resolved	-	-	-	-	14	6/6
+27F	534R	0	Escherichia coli	no amplicon	-	-	-	-	0	0/7
+27F	534R	0	Flavobacterium psychrophilum	resolved	-	-	-	-	0	6/6
+27F	534R	0	Francisella tularensis	resolved	-	-	-	-	0	3/3
+27F	534R	0	Helicobacter pylori	resolved	-	-	-	-	0	2/2
+27F	534R	0	Klebsiella pneumoniae	no amplicon	-	-	-	-	0	0/8
+27F	534R	0	Legionella pneumophila	resolved	-	-	-	-	149	3/3
+27F	534R	0	Listeria innocua	resolved	-	-	-	-	1	6/6
+27F	534R	0	Listeria monocytogenes	resolved	-	-	-	-	55	5/6
+27F	534R	0	Neisseria meningitidis	resolved	-	-	-	-	0	4/4
+27F	534R	0	Pseudomonas aeruginosa	no amplicon	-	-	-	-	0	0/4
+27F	534R	0	Rickettsia prowazekii	no amplicon	-	-	-	-	0	0/1
+27F	534R	0	Salmonella enterica	no amplicon	-	-	-	-	0	0/7
+27F	534R	0	Salmonella enterica subsp. enterica serovar Typhi	no amplicon	-	-	-	-	0	0/7
+27F	534R	0	Shigella boydii	no amplicon	-	-	-	-	0	0/7
+27F	534R	0	Shigella dysenteriae	no amplicon	-	-	-	-	0	0/7
+27F	534R	0	Shigella flexneri	no amplicon	-	-	-	-	0	0/7
+27F	534R	0	Shigella sonnei	no amplicon	-	-	-	-	0	0/7
+27F	534R	0	Staphylococcus aureus	resolved	-	-	-	-	1	5/5
+27F	534R	0	Staphylococcus epidermidis	resolved	-	-	-	-	119	6/6
+27F	534R	0	Stenotrophomonas maltophilia	resolved, check	-	-	-	Stenotrophomonas (unnamed) (2)	12	4/4
+27F	534R	0	Streptococcus equi	resolved	-	-	-	-	0	6/6
+27F	534R	0	Streptococcus equinus	resolved	-	-	-	-	0	7/7
+27F	534R	0	Streptococcus pneumoniae	resolved	-	-	-	-	0	4/4
+27F	534R	0	Streptococcus suis	resolved	-	-	-	-	0	4/4
+27F	534R	0	Vibrio cholerae	no amplicon	-	-	-	-	0	0/10
+27F	534R	0	Vibrio parahaemolyticus	no amplicon	-	-	-	-	0	0/11
+27F	534R	0	Yersinia enterocolitica	no amplicon	-	-	-	-	0	0/7
+27F	534R	0	Yersinia pestis	no amplicon	-	-	-	-	0	0/6
+27F	534R	2	Acinetobacter baumannii	resolved, check	-	-	-	Acinetobacter (unnamed) (7)	19	6/6
+27F	534R	2	Bacillus anthracis	covered only: targets + freshwater	Bacillus cereus	-	Bacillus tropicus (1); Bacillus pacificus (1)	Bacillus (unnamed) (2)	0	11/11
+27F	534R	2	Bacillus cereus	covered only: targets + freshwater	Bacillus anthracis	-	Bacillus tropicus (1); Bacillus pacificus (1)	Bacillus (unnamed) (2)	0	13/13
+27F	534R	2	Brucella abortus	covered only: targets	Brucella suis	-	-	-	0	3/3
+27F	534R	2	Brucella suis	covered only: targets	Brucella abortus	-	-	-	0	3/3
+27F	534R	2	Burkholderia pseudomallei	resolved	-	-	-	-	10	4/4
+27F	534R	2	Campylobacter coli	resolved	-	-	-	-	1	3/3
+27F	534R	2	Campylobacter jejuni	resolved	-	-	-	-	12	3/3
+27F	534R	2	Clostridioides difficile	resolved, check	-	-	-	Clostridioides (unnamed) (1)	10	12/12
+27F	534R	2	Clostridium botulinum	resolved	-	-	-	-	0	9/9
+27F	534R	2	Clostridium perfringens	resolved	-	-	-	-	2	10/10
+27F	534R	2	Coxiella burnetii	resolved	-	-	-	-	0	1/1
+27F	534R	2	Enterococcus durans	resolved	-	-	-	-	0	6/6
+27F	534R	2	Enterococcus faecalis	resolved	-	-	-	-	13	4/4
+27F	534R	2	Enterococcus faecium	resolved	-	-	-	-	33	6/6
+27F	534R	2	Enterococcus hirae	resolved	-	-	-	-	14	6/6
+27F	534R	2	Escherichia coli	covered only: targets	Shigella boydii; Shigella dysenteriae; Shigella flexneri; Shigella sonnei	-	-	Escherichia (unnamed) (5)	219	7/7
+27F	534R	2	Flavobacterium psychrophilum	resolved	-	-	-	-	0	6/6
+27F	534R	2	Francisella tularensis	resolved	-	-	-	-	0	3/3
+27F	534R	2	Helicobacter pylori	resolved	-	-	-	-	0	2/2
+27F	534R	2	Klebsiella pneumoniae	resolved	-	-	-	-	8	8/8
+27F	534R	2	Legionella pneumophila	resolved	-	-	-	-	149	3/3
+27F	534R	2	Listeria innocua	resolved	-	-	-	-	1	6/6
+27F	534R	2	Listeria monocytogenes	resolved	-	-	-	-	55	5/6
+27F	534R	2	Neisseria meningitidis	resolved	-	-	-	-	0	4/4
+27F	534R	2	Pseudomonas aeruginosa	resolved	-	-	-	-	0	4/4
+27F	534R	2	Rickettsia prowazekii	resolved	-	-	-	-	0	1/1
+27F	534R	2	Salmonella enterica	resolved	-	-	-	-	206	6/7
+27F	534R	2	Salmonella enterica subsp. enterica serovar Typhi	resolved	-	-	-	-	213	7/7
+27F	534R	2	Shigella boydii	covered only: targets	Escherichia coli; Shigella dysenteriae; Shigella flexneri; Shigella sonnei	-	-	-	0	7/7
+27F	534R	2	Shigella dysenteriae	covered only: targets + freshwater	Escherichia coli; Shigella boydii; Shigella flexneri; Shigella sonnei	-	Escherichia albertii (1)	Shigella (unnamed) (4)	0	7/7
+27F	534R	2	Shigella flexneri	covered only: targets	Escherichia coli; Shigella boydii; Shigella dysenteriae; Shigella sonnei	-	-	-	0	7/7
+27F	534R	2	Shigella sonnei	covered only: targets + freshwater	Escherichia coli; Shigella boydii; Shigella dysenteriae; Shigella flexneri	-	Escherichia albertii (1)	Shigella (unnamed) (1)	0	7/7
+27F	534R	2	Staphylococcus aureus	resolved	-	-	-	-	1	5/5
+27F	534R	2	Staphylococcus epidermidis	resolved	-	-	-	-	119	6/6
+27F	534R	2	Stenotrophomonas maltophilia	resolved, check	-	-	-	Stenotrophomonas (unnamed) (2)	12	4/4
+27F	534R	2	Streptococcus equi	resolved	-	-	-	-	0	6/6
+27F	534R	2	Streptococcus equinus	resolved	-	-	-	-	0	7/7
+27F	534R	2	Streptococcus pneumoniae	resolved	-	-	-	-	0	4/4
+27F	534R	2	Streptococcus suis	resolved	-	-	-	-	0	4/4
+27F	534R	2	Vibrio cholerae	resolved, check	-	-	-	Vibrio (unnamed) (6)	174	10/10
+27F	534R	2	Vibrio parahaemolyticus	resolved, check	-	-	-	Vibrio (unnamed) (1)	33	11/11
+27F	534R	2	Yersinia enterocolitica	resolved, check	-	-	-	Yersinia (unnamed) (1)	0	7/7
+27F	534R	2	Yersinia pestis	resolved	-	-	-	-	0	6/6
+341F	805R	0	Acinetobacter baumannii	resolved, check	-	-	-	Acinetobacter (unnamed) (16)	37	6/6
+341F	805R	0	Bacillus anthracis	covered only: targets + freshwater	Bacillus cereus	-	Bacillus thuringiensis (11); Bacillus mycoides (7); Bacillus paramycoides (6); Bacillus wiedmannii (4); Bacillus bombysepticus (3); Bacillus tropicus (2); Bacillus toyonensis (2); Bacillus albus (1); Bacillus proteolyticus (1); Bacillus pseudomycoides (1); Bacillus pacificus (1)	Bacillus (unnamed) (68)	4	11/11
+341F	805R	0	Bacillus cereus	covered only: targets + freshwater	Bacillus anthracis	-	Bacillus thuringiensis (11); Bacillus mycoides (7); Bacillus paramycoides (6); Bacillus wiedmannii (4); Bacillus bombysepticus (3); Bacillus tropicus (2); Bacillus toyonensis (2); Bacillus albus (1); Bacillus proteolyticus (1); Bacillus pseudomycoides (1); Bacillus pacificus (1)	Bacillus (unnamed) (68)	46	13/13
+341F	805R	0	Brucella abortus	covered only: targets + freshwater	Brucella suis	-	Brucella anthropi (4); Ochrobactrum anthropi 60a (1)	Brucella (unnamed) (17)	0	3/3
+341F	805R	0	Brucella suis	covered only: targets + freshwater	Brucella abortus	-	Brucella anthropi (4); Ochrobactrum anthropi 60a (1)	Brucella (unnamed) (17)	0	3/3
+341F	805R	0	Burkholderia pseudomallei	resolved	-	-	-	-	10	4/4
+341F	805R	0	Campylobacter coli	covered only: targets	Campylobacter jejuni	-	-	-	85	3/3
+341F	805R	0	Campylobacter jejuni	covered only: targets	Campylobacter coli	-	-	-	63	3/3
+341F	805R	0	Clostridioides difficile	resolved, check	-	-	-	Clostridioides (unnamed) (12)	12	12/12
+341F	805R	0	Clostridium botulinum	resolved, check	-	-	-	Clostridium (unnamed) (1)	1	9/9
+341F	805R	0	Clostridium perfringens	resolved	-	-	-	-	7	10/10
+341F	805R	0	Coxiella burnetii	no amplicon	-	-	-	-	0	0/1
+341F	805R	0	Enterococcus durans	covered only: targets + freshwater	Enterococcus faecium; Enterococcus hirae	-	Enterococcus rivorum (5)	Enterococcus (unnamed) (1)	0	6/6
+341F	805R	0	Enterococcus faecalis	resolved	-	-	-	-	31	4/4
+341F	805R	0	Enterococcus faecium	covered only: targets + freshwater	Enterococcus durans; Enterococcus hirae	-	Enterococcus rivorum (5)	Enterococcus (unnamed) (1)	110	6/6
+341F	805R	0	Enterococcus hirae	covered only: targets + freshwater	Enterococcus durans; Enterococcus faecium	-	Enterococcus rivorum (5)	Enterococcus (unnamed) (1)	17	5/6
+341F	805R	0	Escherichia coli	covered only: targets + freshwater	Shigella boydii; Shigella dysenteriae; Shigella flexneri; Shigella sonnei	-	Escherichia fergusonii (14); Escherichia albertii (9); Escherichia marmotae (3)	Escherichia (unnamed) (270)	1064	7/7
+341F	805R	0	Flavobacterium psychrophilum	resolved, check	-	-	-	Flavobacterium (unnamed) (1)	0	6/6
+341F	805R	0	Francisella tularensis	resolved	-	-	-	-	0	3/3
+341F	805R	0	Helicobacter pylori	resolved	-	-	-	-	0	2/2
+341F	805R	0	Klebsiella pneumoniae	resolved	-	-	-	-	8	8/8
+341F	805R	0	Legionella pneumophila	resolved	-	-	-	-	148	3/3
+341F	805R	0	Listeria innocua	covered only: targets + freshwater	Listeria monocytogenes	-	Listeria seeligeri (6); Listeria marthii (1)	-	3	6/6
+341F	805R	0	Listeria monocytogenes	covered only: targets + freshwater	Listeria innocua	-	Listeria seeligeri (6); Listeria marthii (1)	-	485	6/6
+341F	805R	0	Neisseria meningitidis	resolved	-	-	-	-	0	4/4
+341F	805R	0	Pseudomonas aeruginosa	resolved, check	-	-	-	Pseudomonas (unnamed) (19)	57	4/4
+341F	805R	0	Rickettsia prowazekii	resolved	-	-	-	-	0	1/1
+341F	805R	0	Salmonella enterica	covered only: targets	Salmonella enterica subsp. enterica serovar Typhi	-	-	-	1000	7/7
+341F	805R	0	Salmonella enterica subsp. enterica serovar Typhi	covered only: targets	Salmonella enterica	-	-	-	989	7/7
+341F	805R	0	Shigella boydii	covered only: targets + freshwater	Escherichia coli; Shigella dysenteriae; Shigella flexneri; Shigella sonnei	-	Escherichia fergusonii (14); Escherichia albertii (9); Escherichia marmotae (3)	Shigella (unnamed) (267)	3	7/7
+341F	805R	0	Shigella dysenteriae	covered only: targets + freshwater	Escherichia coli; Shigella boydii; Shigella flexneri; Shigella sonnei	-	Escherichia fergusonii (14); Escherichia albertii (9); Escherichia marmotae (3)	Shigella (unnamed) (267)	0	7/7
+341F	805R	0	Shigella flexneri	covered only: targets	Escherichia coli; Shigella boydii; Shigella dysenteriae; Shigella sonnei	-	-	Shigella (unnamed) (2)	0	7/7
+341F	805R	0	Shigella sonnei	covered only: targets + freshwater	Escherichia coli; Shigella boydii; Shigella dysenteriae; Shigella flexneri	-	Escherichia fergusonii (14); Escherichia albertii (9); Escherichia marmotae (3)	Shigella (unnamed) (269)	4	7/7
+341F	805R	0	Staphylococcus aureus	resolved	-	-	-	-	7	5/5
+341F	805R	0	Staphylococcus epidermidis	covered only: freshwater	-	-	Staphylococcus caprae (1)	Staphylococcus (unnamed) (24)	171	6/6
+341F	805R	0	Stenotrophomonas maltophilia	resolved, check	-	-	-	Stenotrophomonas (unnamed) (2)	8	4/4
+341F	805R	0	Streptococcus equi	resolved	-	-	-	-	0	6/6
+341F	805R	0	Streptococcus equinus	resolved	-	-	-	-	0	7/7
+341F	805R	0	Streptococcus pneumoniae	resolved	-	-	-	-	6	4/4
+341F	805R	0	Streptococcus suis	resolved	-	-	-	-	0	4/4
+341F	805R	0	Vibrio cholerae	covered only: freshwater	-	-	Vibrio metoecus (13)	Vibrio (unnamed) (13)	206	10/10
+341F	805R	0	Vibrio parahaemolyticus	covered only: freshwater	-	-	Vibrio campbellii (8); Vibrio harveyi (3); Vibrio rotiferianus (2)	Vibrio (unnamed) (10)	78	11/11
+341F	805R	0	Yersinia enterocolitica	resolved, check	-	-	-	Yersinia (unnamed) (7)	0	7/7
+341F	805R	0	Yersinia pestis	resolved	-	-	-	-	0	6/6
+341F	805R	2	Acinetobacter baumannii	resolved, check	-	-	-	Acinetobacter (unnamed) (16)	37	6/6
+341F	805R	2	Bacillus anthracis	covered only: targets + freshwater	Bacillus cereus	-	Bacillus thuringiensis (11); Bacillus mycoides (7); Bacillus paramycoides (6); Bacillus wiedmannii (4); Bacillus bombysepticus (3); Bacillus tropicus (2); Bacillus toyonensis (2); Bacillus albus (1); Bacillus proteolyticus (1); Bacillus pseudomycoides (1); Bacillus pacificus (1)	Bacillus (unnamed) (68)	4	11/11
+341F	805R	2	Bacillus cereus	covered only: targets + freshwater	Bacillus anthracis	-	Bacillus thuringiensis (11); Bacillus mycoides (7); Bacillus paramycoides (6); Bacillus wiedmannii (4); Bacillus bombysepticus (3); Bacillus tropicus (2); Bacillus toyonensis (2); Bacillus albus (1); Bacillus proteolyticus (1); Bacillus pseudomycoides (1); Bacillus pacificus (1)	Bacillus (unnamed) (68)	47	13/13
+341F	805R	2	Brucella abortus	covered only: targets + freshwater	Brucella suis	-	Brucella anthropi (4); Ochrobactrum anthropi 60a (1)	Brucella (unnamed) (17)	0	3/3
+341F	805R	2	Brucella suis	covered only: targets + freshwater	Brucella abortus	-	Brucella anthropi (4); Ochrobactrum anthropi 60a (1)	Brucella (unnamed) (17)	0	3/3
+341F	805R	2	Burkholderia pseudomallei	resolved	-	-	-	-	10	4/4
+341F	805R	2	Campylobacter coli	covered only: targets	Campylobacter jejuni	-	-	-	85	3/3
+341F	805R	2	Campylobacter jejuni	covered only: targets	Campylobacter coli	-	-	-	63	3/3
+341F	805R	2	Clostridioides difficile	resolved, check	-	-	-	Clostridioides (unnamed) (12)	12	12/12
+341F	805R	2	Clostridium botulinum	resolved, check	-	-	-	Clostridium (unnamed) (1)	1	9/9
+341F	805R	2	Clostridium perfringens	resolved	-	-	-	-	7	10/10
+341F	805R	2	Coxiella burnetii	resolved	-	-	-	-	0	1/1
+341F	805R	2	Enterococcus durans	covered only: targets + freshwater	Enterococcus faecium; Enterococcus hirae	-	Enterococcus rivorum (5)	Enterococcus (unnamed) (1)	0	6/6
+341F	805R	2	Enterococcus faecalis	resolved	-	-	-	-	31	4/4
+341F	805R	2	Enterococcus faecium	covered only: targets + freshwater	Enterococcus durans; Enterococcus hirae	-	Enterococcus rivorum (5)	Enterococcus (unnamed) (1)	110	6/6
+341F	805R	2	Enterococcus hirae	covered only: targets + freshwater	Enterococcus durans; Enterococcus faecium	-	Enterococcus rivorum (5)	Enterococcus (unnamed) (1)	17	5/6
+341F	805R	2	Escherichia coli	covered only: targets + freshwater	Shigella boydii; Shigella dysenteriae; Shigella flexneri; Shigella sonnei	-	Escherichia fergusonii (14); Escherichia albertii (9); Escherichia marmotae (3)	Escherichia (unnamed) (270)	1065	7/7
+341F	805R	2	Flavobacterium psychrophilum	resolved, check	-	-	-	Flavobacterium (unnamed) (1)	0	6/6
+341F	805R	2	Francisella tularensis	resolved	-	-	-	-	0	3/3
+341F	805R	2	Helicobacter pylori	resolved	-	-	-	-	0	2/2
+341F	805R	2	Klebsiella pneumoniae	resolved	-	-	-	-	8	8/8
+341F	805R	2	Legionella pneumophila	resolved	-	-	-	-	148	3/3
+341F	805R	2	Listeria innocua	covered only: targets + freshwater	Listeria monocytogenes	-	Listeria seeligeri (6); Listeria marthii (1)	-	3	6/6
+341F	805R	2	Listeria monocytogenes	covered only: targets + freshwater	Listeria innocua	-	Listeria seeligeri (6); Listeria marthii (1)	-	485	6/6
+341F	805R	2	Neisseria meningitidis	resolved	-	-	-	-	0	4/4
+341F	805R	2	Pseudomonas aeruginosa	resolved, check	-	-	-	Pseudomonas (unnamed) (19)	59	4/4
+341F	805R	2	Rickettsia prowazekii	resolved	-	-	-	-	0	1/1
+341F	805R	2	Salmonella enterica	covered only: targets	Salmonella enterica subsp. enterica serovar Typhi	-	-	-	1000	7/7
+341F	805R	2	Salmonella enterica subsp. enterica serovar Typhi	covered only: targets	Salmonella enterica	-	-	-	989	7/7
+341F	805R	2	Shigella boydii	covered only: targets + freshwater	Escherichia coli; Shigella dysenteriae; Shigella flexneri; Shigella sonnei	-	Escherichia fergusonii (14); Escherichia albertii (9); Escherichia marmotae (3)	Shigella (unnamed) (267)	3	7/7
+341F	805R	2	Shigella dysenteriae	covered only: targets + freshwater	Escherichia coli; Shigella boydii; Shigella flexneri; Shigella sonnei	-	Escherichia fergusonii (14); Escherichia albertii (9); Escherichia marmotae (3)	Shigella (unnamed) (267)	0	7/7
+341F	805R	2	Shigella flexneri	covered only: targets	Escherichia coli; Shigella boydii; Shigella dysenteriae; Shigella sonnei	-	-	Shigella (unnamed) (2)	0	7/7
+341F	805R	2	Shigella sonnei	covered only: targets + freshwater	Escherichia coli; Shigella boydii; Shigella dysenteriae; Shigella flexneri	-	Escherichia fergusonii (14); Escherichia albertii (9); Escherichia marmotae (3)	Shigella (unnamed) (269)	4	7/7
+341F	805R	2	Staphylococcus aureus	resolved	-	-	-	-	7	5/5
+341F	805R	2	Staphylococcus epidermidis	covered only: freshwater	-	-	Staphylococcus caprae (1)	Staphylococcus (unnamed) (24)	172	6/6
+341F	805R	2	Stenotrophomonas maltophilia	resolved, check	-	-	-	Stenotrophomonas (unnamed) (2)	8	4/4
+341F	805R	2	Streptococcus equi	resolved	-	-	-	-	0	6/6
+341F	805R	2	Streptococcus equinus	resolved	-	-	-	-	0	7/7
+341F	805R	2	Streptococcus pneumoniae	resolved	-	-	-	-	6	4/4
+341F	805R	2	Streptococcus suis	resolved	-	-	-	-	0	4/4
+341F	805R	2	Vibrio cholerae	covered only: freshwater	-	-	Vibrio metoecus (13)	Vibrio (unnamed) (13)	206	10/10
+341F	805R	2	Vibrio parahaemolyticus	covered only: freshwater	-	-	Vibrio campbellii (9); Vibrio harveyi (3); Vibrio rotiferianus (2)	Vibrio (unnamed) (10)	78	11/11
+341F	805R	2	Yersinia enterocolitica	resolved, check	-	-	-	Yersinia (unnamed) (7)	0	7/7
+341F	805R	2	Yersinia pestis	resolved	-	-	-	-	0	6/6
+515F	806R_3	0	Acinetobacter baumannii	resolved, check	-	-	-	Acinetobacter (unnamed) (27)	63	6/6
+515F	806R_3	0	Bacillus anthracis	covered only: targets + freshwater	Bacillus cereus	-	Bacillus thuringiensis (12); Bacillus paramycoides (8); Bacillus mycoides (7); Bacillus wiedmannii (4); Bacillus toyonensis (3); Bacillus bombysepticus (3); Bacillus tropicus (2); Bacillus albus (1); Bacillus proteolyticus (1); Bacillus pseudomycoides (1); Bacillus pacificus (1)	Bacillus (unnamed) (70)	5	11/11
+515F	806R_3	0	Bacillus cereus	covered only: targets + freshwater	Bacillus anthracis	-	Bacillus thuringiensis (12); Bacillus paramycoides (8); Bacillus mycoides (7); Bacillus wiedmannii (4); Bacillus toyonensis (3); Bacillus bombysepticus (3); Bacillus tropicus (2); Bacillus albus (1); Bacillus proteolyticus (1); Bacillus pseudomycoides (1); Bacillus pacificus (1)	Bacillus (unnamed) (70)	56	13/13
+515F	806R_3	0	Brucella abortus	covered only: targets + freshwater	Brucella suis	-	Brucella anthropi (4); Ochrobactrum anthropi 60a (1)	Brucella (unnamed) (19)	0	3/3
+515F	806R_3	0	Brucella suis	covered only: targets + freshwater	Brucella abortus	-	Brucella anthropi (4); Ochrobactrum anthropi 60a (1)	Brucella (unnamed) (19)	0	3/3
+515F	806R_3	0	Burkholderia pseudomallei	covered only: freshwater	-	-	Burkholderia lata (2); Burkholderia cenocepacia (1); Burkholderia cepacia (1)	Burkholderia (unnamed) (5)	10	4/4
+515F	806R_3	0	Campylobacter coli	covered only: targets	Campylobacter jejuni	-	-	-	85	3/3
+515F	806R_3	0	Campylobacter jejuni	covered only: targets	Campylobacter coli	-	-	-	70	3/3
+515F	806R_3	0	Clostridioides difficile	resolved, check	-	-	-	Clostridioides (unnamed) (12)	12	12/12
+515F	806R_3	0	Clostridium botulinum	resolved, check	-	-	-	Clostridium (unnamed) (1)	1	9/9
+515F	806R_3	0	Clostridium perfringens	resolved	-	-	-	-	7	10/10
+515F	806R_3	0	Coxiella burnetii	no amplicon	-	-	-	-	0	0/1
+515F	806R_3	0	Enterococcus durans	covered only: targets + freshwater	Enterococcus faecalis; Enterococcus faecium; Enterococcus hirae	-	Enterococcus rivorum (6); Enterococcus mundtii (2); Enterococcus lactis (1)	Enterococcus (unnamed) (1)	0	6/6
+515F	806R_3	0	Enterococcus faecalis	covered only: targets + freshwater	Enterococcus durans; Enterococcus faecium; Enterococcus hirae	-	Enterococcus rivorum (6); Enterococcus mundtii (2); Enterococcus lactis (1)	Enterococcus (unnamed) (1)	32	4/4
+515F	806R_3	0	Enterococcus faecium	covered only: targets + freshwater	Enterococcus durans; Enterococcus faecalis; Enterococcus hirae	-	Enterococcus rivorum (6); Enterococcus mundtii (2); Enterococcus lactis (1)	Enterococcus (unnamed) (1)	111	6/6
+515F	806R_3	0	Enterococcus hirae	covered only: targets + freshwater	Enterococcus durans; Enterococcus faecalis; Enterococcus faecium	-	Enterococcus rivorum (6); Enterococcus mundtii (2); Enterococcus lactis (1)	Enterococcus (unnamed) (1)	17	5/6
+515F	806R_3	0	Escherichia coli	covered only: targets + freshwater	Shigella boydii; Shigella dysenteriae; Shigella flexneri; Shigella sonnei	-	Escherichia fergusonii (18); Escherichia albertii (12); Escherichia marmotae (3)	Escherichia (unnamed) (295)	1133	7/7
+515F	806R_3	0	Flavobacterium psychrophilum	resolved, check	-	-	-	Flavobacterium (unnamed) (32)	0	6/6
+515F	806R_3	0	Francisella tularensis	resolved	-	-	-	-	2	3/3
+515F	806R_3	0	Helicobacter pylori	resolved	-	-	-	-	0	2/2
+515F	806R_3	0	Klebsiella pneumoniae	covered only: freshwater	-	Enterobacter hormaechei (34); Enterobacter asburiae (30); Enterobacter ludwigii (21); Lelliottia (20); Pantoea agglomerans (20); Leclercia adecarboxylata (20); Enterobacter kobei (18); Enterobacter mori (16); Enterobacter cloacae (12); Scandinavium (10); Huaxiibacter (9); Siccibacter (8); Enterobacter roggenkampii (8); Buttiauxella (6); Kluyvera--other (5); Lelliottia jeotgali (5); Enterobacter hormaechei subsp. xiangfangensis (4); Enterobacter--other+Klebsiella--other (4); Kluyvera (4); Kluyvera ascorbata (4); Enterobacter (3); Enterobacter soli (3); Serratia (3); Lelliottia amnigena (3); Kluyvera cryocrescens (3); Buttiauxella agrestis (3); Buttiauxella izardii (2); Enterobacter cancerogenus (2); Enterobacter hormaechei subsp. steigerwaltii (1); Erwinia (1); Erwinia persicina (1); Kluyvera intermedia (1); Enterobacter quasiroggenkampii (1); Enterobacter bugandensis (1); Dryocola (1); Enterobacter quasihormaechei (1)	Klebsiella quasipneumoniae (27); Klebsiella aerogenes (20); Klebsiella variicola (13); Klebsiella quasipneumoniae subsp. similipneumoniae (8); Klebsiella huaxiensis (2); Klebsiella quasipneumoniae subsp. quasipneumoniae (2); Kluyvera cryocrescens (1); Klebsiella terrigena (1)	Klebsiella (unnamed) (122)	159	8/8
+515F	806R_3	0	Legionella pneumophila	resolved, check	-	-	-	Legionella (unnamed) (1)	201	3/3
+515F	806R_3	0	Listeria innocua	covered only: targets + freshwater	Listeria monocytogenes	-	Listeria seeligeri (6); Listeria marthii (1)	Listeria (unnamed) (1)	3	6/6
+515F	806R_3	0	Listeria monocytogenes	covered only: targets + freshwater	Listeria innocua	-	Listeria seeligeri (6); Listeria marthii (1)	Listeria (unnamed) (1)	485	6/6
+515F	806R_3	0	Neisseria meningitidis	resolved	-	-	-	-	0	4/4
+515F	806R_3	0	Pseudomonas aeruginosa	resolved, check	-	-	-	Pseudomonas (unnamed) (21)	77	4/4
+515F	806R_3	0	Rickettsia prowazekii	resolved, check	-	-	-	Rickettsia (unnamed) (2)	0	1/1
+515F	806R_3	0	Salmonella enterica	covered only: targets + freshwater	Salmonella enterica subsp. enterica serovar Typhi	Yokenella (1); Phytobacter diazotrophicus (1); Pantoea agglomerans (1); Levinea (1)	-	-	1107	7/7
+515F	806R_3	0	Salmonella enterica subsp. enterica serovar Typhi	covered only: targets + freshwater	Salmonella enterica	Yokenella (1); Phytobacter diazotrophicus (1); Pantoea agglomerans (1); Levinea (1)	-	-	1107	7/7
+515F	806R_3	0	Shigella boydii	covered only: targets + freshwater	Escherichia coli; Shigella dysenteriae; Shigella flexneri; Shigella sonnei	-	Escherichia fergusonii (18); Escherichia albertii (12); Escherichia marmotae (3)	Shigella (unnamed) (292)	3	7/7
+515F	806R_3	0	Shigella dysenteriae	covered only: targets + freshwater	Escherichia coli; Shigella boydii; Shigella flexneri; Shigella sonnei	-	Escherichia fergusonii (18); Escherichia albertii (12); Escherichia marmotae (3)	Shigella (unnamed) (292)	0	7/7
+515F	806R_3	0	Shigella flexneri	covered only: targets + freshwater	Escherichia coli; Shigella boydii; Shigella dysenteriae; Shigella sonnei	-	Escherichia fergusonii (18); Escherichia albertii (12); Escherichia marmotae (3)	Shigella (unnamed) (292)	7	7/7
+515F	806R_3	0	Shigella sonnei	covered only: targets + freshwater	Escherichia coli; Shigella boydii; Shigella dysenteriae; Shigella flexneri	-	Escherichia fergusonii (18); Escherichia albertii (12); Escherichia marmotae (3)	Shigella (unnamed) (292)	4	7/7
+515F	806R_3	0	Staphylococcus aureus	covered only: targets + freshwater	Staphylococcus epidermidis	-	Staphylococcus pasteuri (30); Staphylococcus warneri (25); Staphylococcus hominis (5); Staphylococcus caprae (2); Staphylococcus hominis subsp. novobiosepticus (2); Staphylococcus capitis subsp. capitis (1); Staphylococcus hominis subsp. hominis (1)	Staphylococcus (unnamed) (40)	9	5/5
+515F	806R_3	0	Staphylococcus epidermidis	covered only: targets + freshwater	Staphylococcus aureus	-	Staphylococcus pasteuri (30); Staphylococcus warneri (25); Staphylococcus hominis (5); Staphylococcus caprae (2); Staphylococcus hominis subsp. novobiosepticus (2); Staphylococcus capitis subsp. capitis (1); Staphylococcus hominis subsp. hominis (1)	Staphylococcus (unnamed) (40)	201	6/6
+515F	806R_3	0	Stenotrophomonas maltophilia	covered only: freshwater	-	-	[Pseudomonas] geniculata (9); [Pseudomonas] hibiscicola (5); Stenotrophomonas hibiscicola (1); Microcoleus anatoxicus PTRS2 (1); Stenotrophomonas geniculata (1); Stenotrophomonas muris (1)	Stenotrophomonas (unnamed) (15)	50	4/4
+515F	806R_3	0	Streptococcus equi	resolved	-	-	-	-	0	6/6
+515F	806R_3	0	Streptococcus equinus	resolved	-	-	-	-	0	7/7
+515F	806R_3	0	Streptococcus pneumoniae	resolved	-	-	-	-	6	4/4
+515F	806R_3	0	Streptococcus suis	resolved	-	-	-	-	0	4/4
+515F	806R_3	0	Vibrio cholerae	covered only: freshwater	-	-	Vibrio metoecus (17)	Vibrio (unnamed) (13)	223	10/10
+515F	806R_3	0	Vibrio parahaemolyticus	covered only: freshwater	-	-	Vibrio campbellii (9); Vibrio sinaloensis (9); Vibrio harveyi (3); Vibrio brasiliensis (3); Vibrio rotiferianus (2); Vibrio tubiashii (2); Vibrio fluvialis (2); Vibrio sagamiensis (1)	Vibrio (unnamed) (17)	109	11/11
+515F	806R_3	0	Yersinia enterocolitica	covered only: targets + freshwater	Yersinia pestis	Serratia--other (36); Serratia plymuthica (11); Rahnella aquatilis CIP 78.65 = ATCC 33071 (8); Serratia liquefaciens (7); Rahnella (4); Rouxiella (2); Serratia proteamaculans (2); Rahnella aquatilis (1)	Yersinia massiliensis (3); Yersinia kristensenii (2)	Yersinia (unnamed) (15)	0	7/7
+515F	806R_3	0	Yersinia pestis	covered only: targets + freshwater	Yersinia enterocolitica	Serratia--other (36); Serratia plymuthica (11); Rahnella aquatilis CIP 78.65 = ATCC 33071 (8); Serratia liquefaciens (7); Rahnella (4); Rouxiella (2); Serratia proteamaculans (2); Rahnella aquatilis (1)	Yersinia massiliensis (3); Yersinia kristensenii (2)	Yersinia (unnamed) (15)	0	6/6
+515F	806R_3	2	Acinetobacter baumannii	resolved, check	-	-	-	Acinetobacter (unnamed) (28)	63	6/6
+515F	806R_3	2	Bacillus anthracis	covered only: targets + freshwater	Bacillus cereus	-	Bacillus thuringiensis (13); Bacillus paramycoides (8); Bacillus mycoides (7); Bacillus wiedmannii (4); Bacillus toyonensis (3); Bacillus bombysepticus (3); Bacillus tropicus (2); Bacillus albus (1); Bacillus proteolyticus (1); Bacillus pseudomycoides (1); Bacillus pacificus (1)	Bacillus (unnamed) (70)	5	11/11
+515F	806R_3	2	Bacillus cereus	covered only: targets + freshwater	Bacillus anthracis	-	Bacillus thuringiensis (13); Bacillus paramycoides (8); Bacillus mycoides (7); Bacillus wiedmannii (4); Bacillus toyonensis (3); Bacillus bombysepticus (3); Bacillus tropicus (2); Bacillus albus (1); Bacillus proteolyticus (1); Bacillus pseudomycoides (1); Bacillus pacificus (1)	Bacillus (unnamed) (70)	57	13/13
+515F	806R_3	2	Brucella abortus	covered only: targets + freshwater	Brucella suis	-	Brucella anthropi (4); Ochrobactrum anthropi 60a (1)	Brucella (unnamed) (19)	0	3/3
+515F	806R_3	2	Brucella suis	covered only: targets + freshwater	Brucella abortus	-	Brucella anthropi (4); Ochrobactrum anthropi 60a (1)	Brucella (unnamed) (19)	0	3/3
+515F	806R_3	2	Burkholderia pseudomallei	covered only: freshwater	-	-	Burkholderia lata (2); Burkholderia cenocepacia (1); Burkholderia cepacia (1)	Burkholderia (unnamed) (5)	10	4/4
+515F	806R_3	2	Campylobacter coli	covered only: targets	Campylobacter jejuni	-	-	-	85	3/3
+515F	806R_3	2	Campylobacter jejuni	covered only: targets	Campylobacter coli	-	-	-	70	3/3
+515F	806R_3	2	Clostridioides difficile	resolved, check	-	-	-	Clostridioides (unnamed) (12)	12	12/12
+515F	806R_3	2	Clostridium botulinum	resolved, check	-	-	-	Clostridium (unnamed) (1)	1	9/9
+515F	806R_3	2	Clostridium perfringens	resolved	-	-	-	-	7	10/10
+515F	806R_3	2	Coxiella burnetii	resolved	-	-	-	-	0	1/1
+515F	806R_3	2	Enterococcus durans	covered only: targets + freshwater	Enterococcus faecalis; Enterococcus faecium; Enterococcus hirae	-	Enterococcus rivorum (6); Enterococcus mundtii (2); Enterococcus lactis (1)	Enterococcus (unnamed) (1)	0	6/6
+515F	806R_3	2	Enterococcus faecalis	covered only: targets + freshwater	Enterococcus durans; Enterococcus faecium; Enterococcus hirae	-	Enterococcus rivorum (6); Enterococcus mundtii (2); Enterococcus lactis (1)	Enterococcus (unnamed) (1)	32	4/4
+515F	806R_3	2	Enterococcus faecium	covered only: targets + freshwater	Enterococcus durans; Enterococcus faecalis; Enterococcus hirae	-	Enterococcus rivorum (6); Enterococcus mundtii (2); Enterococcus lactis (1)	Enterococcus (unnamed) (1)	111	6/6
+515F	806R_3	2	Enterococcus hirae	covered only: targets + freshwater	Enterococcus durans; Enterococcus faecalis; Enterococcus faecium	-	Enterococcus rivorum (6); Enterococcus mundtii (2); Enterococcus lactis (1)	Enterococcus (unnamed) (1)	17	5/6
+515F	806R_3	2	Escherichia coli	covered only: targets + freshwater	Shigella boydii; Shigella dysenteriae; Shigella flexneri; Shigella sonnei	-	Escherichia fergusonii (18); Escherichia albertii (12); Escherichia marmotae (3)	Escherichia (unnamed) (295)	1134	7/7
+515F	806R_3	2	Flavobacterium psychrophilum	resolved, check	-	-	-	Flavobacterium (unnamed) (32)	0	6/6
+515F	806R_3	2	Francisella tularensis	resolved	-	-	-	-	2	3/3
+515F	806R_3	2	Helicobacter pylori	resolved	-	-	-	-	0	2/2
+515F	806R_3	2	Klebsiella pneumoniae	covered only: freshwater	-	Enterobacter hormaechei (34); Enterobacter asburiae (30); Enterobacter ludwigii (21); Lelliottia (20); Pantoea agglomerans (20); Leclercia adecarboxylata (20); Enterobacter kobei (18); Enterobacter mori (16); Scandinavium (12); Enterobacter cloacae (12); Huaxiibacter (9); Siccibacter (8); Enterobacter roggenkampii (8); Buttiauxella (6); Kluyvera--other (6); Lelliottia jeotgali (5); Enterobacter hormaechei subsp. xiangfangensis (4); Enterobacter--other+Klebsiella--other (4); Kluyvera (4); Kluyvera ascorbata (4); Enterobacter (3); Enterobacter soli (3); Serratia (3); Lelliottia amnigena (3); Kluyvera cryocrescens (3); Buttiauxella agrestis (3); Buttiauxella izardii (2); Enterobacter cancerogenus (2); Enterobacter hormaechei subsp. steigerwaltii (1); Erwinia (1); Erwinia persicina (1); Kluyvera intermedia (1); Enterobacter quasiroggenkampii (1); Enterobacter bugandensis (1); Dryocola (1); Enterobacter quasihormaechei (1)	Klebsiella quasipneumoniae (27); Klebsiella aerogenes (20); Klebsiella variicola (13); Klebsiella quasipneumoniae subsp. similipneumoniae (8); Klebsiella huaxiensis (2); Klebsiella quasipneumoniae subsp. quasipneumoniae (2); Kluyvera cryocrescens (1); Klebsiella terrigena (1)	Klebsiella (unnamed) (122)	160	8/8
+515F	806R_3	2	Legionella pneumophila	resolved, check	-	-	-	Legionella (unnamed) (1)	202	3/3
+515F	806R_3	2	Listeria innocua	covered only: targets + freshwater	Listeria monocytogenes	-	Listeria seeligeri (6); Listeria marthii (1)	Listeria (unnamed) (1)	3	6/6
+515F	806R_3	2	Listeria monocytogenes	covered only: targets + freshwater	Listeria innocua	-	Listeria seeligeri (6); Listeria marthii (1)	Listeria (unnamed) (1)	485	6/6
+515F	806R_3	2	Neisseria meningitidis	resolved	-	-	-	-	0	4/4
+515F	806R_3	2	Pseudomonas aeruginosa	resolved, check	-	-	-	Pseudomonas (unnamed) (21)	77	4/4
+515F	806R_3	2	Rickettsia prowazekii	resolved, check	-	-	-	Rickettsia (unnamed) (2)	0	1/1
+515F	806R_3	2	Salmonella enterica	covered only: targets + freshwater	Salmonella enterica subsp. enterica serovar Typhi	Yokenella (1); Phytobacter diazotrophicus (1); Pantoea agglomerans (1); Levinea (1)	-	-	1108	7/7
+515F	806R_3	2	Salmonella enterica subsp. enterica serovar Typhi	covered only: targets + freshwater	Salmonella enterica	Yokenella (1); Phytobacter diazotrophicus (1); Pantoea agglomerans (1); Levinea (1)	-	-	1108	7/7
+515F	806R_3	2	Shigella boydii	covered only: targets + freshwater	Escherichia coli; Shigella dysenteriae; Shigella flexneri; Shigella sonnei	-	Escherichia fergusonii (18); Escherichia albertii (12); Escherichia marmotae (3)	Shigella (unnamed) (292)	3	7/7
+515F	806R_3	2	Shigella dysenteriae	covered only: targets + freshwater	Escherichia coli; Shigella boydii; Shigella flexneri; Shigella sonnei	-	Escherichia fergusonii (18); Escherichia albertii (12); Escherichia marmotae (3)	Shigella (unnamed) (292)	0	7/7
+515F	806R_3	2	Shigella flexneri	covered only: targets + freshwater	Escherichia coli; Shigella boydii; Shigella dysenteriae; Shigella sonnei	-	Escherichia fergusonii (18); Escherichia albertii (12); Escherichia marmotae (3)	Shigella (unnamed) (292)	7	7/7
+515F	806R_3	2	Shigella sonnei	covered only: targets + freshwater	Escherichia coli; Shigella boydii; Shigella dysenteriae; Shigella flexneri	-	Escherichia fergusonii (18); Escherichia albertii (12); Escherichia marmotae (3)	Shigella (unnamed) (292)	4	7/7
+515F	806R_3	2	Staphylococcus aureus	covered only: targets + freshwater	Staphylococcus epidermidis	-	Staphylococcus pasteuri (30); Staphylococcus warneri (25); Staphylococcus hominis (5); Staphylococcus caprae (2); Staphylococcus hominis subsp. novobiosepticus (2); Staphylococcus capitis subsp. capitis (1); Staphylococcus hominis subsp. hominis (1)	Staphylococcus (unnamed) (42)	9	5/5
+515F	806R_3	2	Staphylococcus epidermidis	covered only: targets + freshwater	Staphylococcus aureus	-	Staphylococcus pasteuri (30); Staphylococcus warneri (25); Staphylococcus hominis (5); Staphylococcus caprae (2); Staphylococcus hominis subsp. novobiosepticus (2); Staphylococcus capitis subsp. capitis (1); Staphylococcus hominis subsp. hominis (1)	Staphylococcus (unnamed) (42)	209	6/6
+515F	806R_3	2	Stenotrophomonas maltophilia	covered only: freshwater	-	-	[Pseudomonas] geniculata (9); [Pseudomonas] hibiscicola (5); Stenotrophomonas hibiscicola (1); Microcoleus anatoxicus PTRS2 (1); Stenotrophomonas geniculata (1); Stenotrophomonas muris (1)	Stenotrophomonas (unnamed) (15)	50	4/4
+515F	806R_3	2	Streptococcus equi	resolved	-	-	-	-	0	6/6
+515F	806R_3	2	Streptococcus equinus	resolved	-	-	-	-	0	7/7
+515F	806R_3	2	Streptococcus pneumoniae	resolved	-	-	-	-	6	4/4
+515F	806R_3	2	Streptococcus suis	resolved	-	-	-	-	0	4/4
+515F	806R_3	2	Vibrio cholerae	covered only: freshwater	-	-	Vibrio metoecus (17)	Vibrio (unnamed) (13)	223	10/10
+515F	806R_3	2	Vibrio parahaemolyticus	covered only: freshwater	-	-	Vibrio campbellii (9); Vibrio sinaloensis (9); Vibrio harveyi (3); Vibrio brasiliensis (3); Vibrio rotiferianus (2); Vibrio tubiashii (2); Vibrio fluvialis (2); Vibrio sagamiensis (1)	Vibrio (unnamed) (17)	109	11/11
+515F	806R_3	2	Yersinia enterocolitica	covered only: targets + freshwater	Yersinia pestis	Serratia--other (37); Serratia plymuthica (11); Rahnella aquatilis CIP 78.65 = ATCC 33071 (8); Serratia liquefaciens (7); Rahnella (4); Rouxiella (2); Serratia proteamaculans (2); Rahnella aquatilis (1)	Yersinia massiliensis (3); Yersinia kristensenii (2)	Yersinia (unnamed) (15)	0	7/7
+515F	806R_3	2	Yersinia pestis	covered only: targets + freshwater	Yersinia enterocolitica	Serratia--other (37); Serratia plymuthica (11); Rahnella aquatilis CIP 78.65 = ATCC 33071 (8); Serratia liquefaciens (7); Rahnella (4); Rouxiella (2); Serratia proteamaculans (2); Rahnella aquatilis (1)	Yersinia massiliensis (3); Yersinia kristensenii (2)	Yersinia (unnamed) (15)	0	6/6
+27F	357R	0	Acinetobacter baumannii	no amplicon	-	-	-	-	0	0/6
+27F	357R	0	Bacillus anthracis	covered only: targets + freshwater	Bacillus cereus	-	Bacillus tropicus (1); Bacillus pacificus (1)	Bacillus (unnamed) (1)	0	11/11
+27F	357R	0	Bacillus cereus	covered only: targets + freshwater	Bacillus anthracis	-	Bacillus tropicus (1); Bacillus pacificus (1)	Bacillus (unnamed) (1)	0	13/13
+27F	357R	0	Brucella abortus	covered only: targets	Brucella suis	-	-	-	0	3/3
+27F	357R	0	Brucella suis	covered only: targets	Brucella abortus	-	-	-	0	3/3
+27F	357R	0	Burkholderia pseudomallei	resolved	-	-	-	-	10	4/4
+27F	357R	0	Campylobacter coli	resolved	-	-	-	-	1	3/3
+27F	357R	0	Campylobacter jejuni	resolved	-	-	-	-	12	3/3
+27F	357R	0	Clostridioides difficile	resolved, check	-	-	-	Clostridioides (unnamed) (1)	10	12/12
+27F	357R	0	Clostridium botulinum	resolved	-	-	-	-	0	9/9
+27F	357R	0	Clostridium perfringens	resolved	-	-	-	-	2	10/10
+27F	357R	0	Coxiella burnetii	no amplicon	-	-	-	-	0	0/1
+27F	357R	0	Enterococcus durans	resolved	-	-	-	-	0	6/6
+27F	357R	0	Enterococcus faecalis	resolved	-	-	-	-	13	4/4
+27F	357R	0	Enterococcus faecium	resolved	-	-	-	-	33	6/6
+27F	357R	0	Enterococcus hirae	resolved	-	-	-	-	14	6/6
+27F	357R	0	Escherichia coli	no amplicon	-	-	-	-	0	0/7
+27F	357R	0	Flavobacterium psychrophilum	resolved, check	-	-	-	Flavobacterium (unnamed) (12)	0	6/6
+27F	357R	0	Francisella tularensis	resolved	-	-	-	-	0	3/3
+27F	357R	0	Helicobacter pylori	resolved	-	-	-	-	0	2/2
+27F	357R	0	Klebsiella pneumoniae	no amplicon	-	-	-	-	0	0/8
+27F	357R	0	Legionella pneumophila	resolved, check	-	-	-	Legionella (unnamed) (1)	192	3/3
+27F	357R	0	Listeria innocua	resolved	-	-	-	-	1	6/6
+27F	357R	0	Listeria monocytogenes	resolved	-	-	-	-	55	5/6
+27F	357R	0	Neisseria meningitidis	resolved	-	-	-	-	0	4/4
+27F	357R	0	Pseudomonas aeruginosa	no amplicon	-	-	-	-	0	0/4
+27F	357R	0	Rickettsia prowazekii	resolved	-	-	-	-	0	1/1
+27F	357R	0	Salmonella enterica	no amplicon	-	-	-	-	0	0/7
+27F	357R	0	Salmonella enterica subsp. enterica serovar Typhi	no amplicon	-	-	-	-	0	0/7
+27F	357R	0	Shigella boydii	no amplicon	-	-	-	-	0	0/7
+27F	357R	0	Shigella dysenteriae	no amplicon	-	-	-	-	0	0/7
+27F	357R	0	Shigella flexneri	no amplicon	-	-	-	-	0	0/7
+27F	357R	0	Shigella sonnei	no amplicon	-	-	-	-	0	0/7
+27F	357R	0	Staphylococcus aureus	resolved	-	-	-	-	1	5/5
+27F	357R	0	Staphylococcus epidermidis	resolved	-	-	-	-	147	6/6
+27F	357R	0	Stenotrophomonas maltophilia	covered only: freshwater	-	-	Stenotrophomonas geniculata (1)	Stenotrophomonas (unnamed) (2)	26	4/4
+27F	357R	0	Streptococcus equi	resolved	-	-	-	-	0	6/6
+27F	357R	0	Streptococcus equinus	resolved	-	-	-	-	0	7/7
+27F	357R	0	Streptococcus pneumoniae	resolved	-	-	-	-	0	4/4
+27F	357R	0	Streptococcus suis	resolved	-	-	-	-	0	4/4
+27F	357R	0	Vibrio cholerae	no amplicon	-	-	-	-	0	0/10
+27F	357R	0	Vibrio parahaemolyticus	no amplicon	-	-	-	-	0	0/11
+27F	357R	0	Yersinia enterocolitica	no amplicon	-	-	-	-	0	0/7
+27F	357R	0	Yersinia pestis	no amplicon	-	-	-	-	0	0/6
+27F	357R	2	Acinetobacter baumannii	resolved, check	-	-	-	Acinetobacter (unnamed) (15)	34	6/6
+27F	357R	2	Bacillus anthracis	covered only: targets + freshwater	Bacillus cereus	-	Bacillus tropicus (1); Bacillus pacificus (1)	Bacillus (unnamed) (2)	0	11/11
+27F	357R	2	Bacillus cereus	covered only: targets + freshwater	Bacillus anthracis	-	Bacillus tropicus (1); Bacillus pacificus (1)	Bacillus (unnamed) (2)	0	13/13
+27F	357R	2	Brucella abortus	covered only: targets	Brucella suis	-	-	-	0	3/3
+27F	357R	2	Brucella suis	covered only: targets	Brucella abortus	-	-	-	0	3/3
+27F	357R	2	Burkholderia pseudomallei	resolved	-	-	-	-	10	4/4
+27F	357R	2	Campylobacter coli	resolved	-	-	-	-	1	3/3
+27F	357R	2	Campylobacter jejuni	resolved	-	-	-	-	12	3/3
+27F	357R	2	Clostridioides difficile	resolved, check	-	-	-	Clostridioides (unnamed) (1)	10	12/12
+27F	357R	2	Clostridium botulinum	resolved	-	-	-	-	0	9/9
+27F	357R	2	Clostridium perfringens	resolved	-	-	-	-	2	10/10
+27F	357R	2	Coxiella burnetii	resolved	-	-	-	-	0	1/1
+27F	357R	2	Enterococcus durans	resolved	-	-	-	-	0	6/6
+27F	357R	2	Enterococcus faecalis	resolved	-	-	-	-	13	4/4
+27F	357R	2	Enterococcus faecium	resolved	-	-	-	-	33	6/6
+27F	357R	2	Enterococcus hirae	resolved	-	-	-	-	14	6/6
+27F	357R	2	Escherichia coli	covered only: targets	Shigella boydii; Shigella dysenteriae; Shigella flexneri; Shigella sonnei	-	-	Escherichia (unnamed) (5)	241	7/7
+27F	357R	2	Flavobacterium psychrophilum	resolved, check	-	-	-	Flavobacterium (unnamed) (12)	0	6/6
+27F	357R	2	Francisella tularensis	resolved	-	-	-	-	0	3/3
+27F	357R	2	Helicobacter pylori	resolved	-	-	-	-	0	2/2
+27F	357R	2	Klebsiella pneumoniae	covered only: freshwater	-	-	Klebsiella quasipneumoniae (20); Klebsiella quasipneumoniae subsp. similipneumoniae (5); Klebsiella variicola (2)	Klebsiella (unnamed) (13)	105	8/8
+27F	357R	2	Legionella pneumophila	resolved, check	-	-	-	Legionella (unnamed) (2)	192	3/3
+27F	357R	2	Listeria innocua	resolved	-	-	-	-	1	6/6
+27F	357R	2	Listeria monocytogenes	resolved	-	-	-	-	55	5/6
+27F	357R	2	Neisseria meningitidis	resolved	-	-	-	-	0	4/4
+27F	357R	2	Pseudomonas aeruginosa	resolved	-	-	-	-	0	4/4
+27F	357R	2	Rickettsia prowazekii	resolved	-	-	-	-	0	1/1
+27F	357R	2	Salmonella enterica	covered only: targets	Salmonella enterica subsp. enterica serovar Typhi	-	-	-	492	6/7
+27F	357R	2	Salmonella enterica subsp. enterica serovar Typhi	covered only: targets	Salmonella enterica	-	-	-	264	7/7
+27F	357R	2	Shigella boydii	covered only: targets	Escherichia coli; Shigella dysenteriae; Shigella flexneri; Shigella sonnei	-	-	-	0	7/7
+27F	357R	2	Shigella dysenteriae	covered only: targets + freshwater	Escherichia coli; Shigella boydii; Shigella flexneri; Shigella sonnei	-	Escherichia albertii (1)	Shigella (unnamed) (18)	0	7/7
+27F	357R	2	Shigella flexneri	covered only: targets	Escherichia coli; Shigella boydii; Shigella dysenteriae; Shigella sonnei	-	-	-	0	7/7
+27F	357R	2	Shigella sonnei	covered only: targets + freshwater	Escherichia coli; Shigella boydii; Shigella dysenteriae; Shigella flexneri	-	Escherichia albertii (1)	Shigella (unnamed) (16)	0	7/7
+27F	357R	2	Staphylococcus aureus	resolved	-	-	-	-	1	5/5
+27F	357R	2	Staphylococcus epidermidis	resolved	-	-	-	-	147	6/6
+27F	357R	2	Stenotrophomonas maltophilia	covered only: freshwater	-	-	Stenotrophomonas geniculata (1)	Stenotrophomonas (unnamed) (2)	26	4/4
+27F	357R	2	Streptococcus equi	resolved	-	-	-	-	0	6/6
+27F	357R	2	Streptococcus equinus	resolved	-	-	-	-	0	7/7
+27F	357R	2	Streptococcus pneumoniae	resolved	-	-	-	-	0	4/4
+27F	357R	2	Streptococcus suis	resolved	-	-	-	-	0	4/4
+27F	357R	2	Vibrio cholerae	resolved, check	-	-	-	Vibrio (unnamed) (6)	189	10/10
+27F	357R	2	Vibrio parahaemolyticus	resolved, check	-	-	-	Vibrio (unnamed) (1)	51	11/11
+27F	357R	2	Yersinia enterocolitica	resolved, check	-	-	-	Yersinia (unnamed) (1)	0	7/7
+27F	357R	2	Yersinia pestis	resolved	-	-	-	-	0	6/6
+338F	806R	0	Acinetobacter baumannii	resolved, check	-	-	-	Acinetobacter (unnamed) (16)	37	6/6
+338F	806R	0	Bacillus anthracis	covered only: targets + freshwater	Bacillus cereus	-	Bacillus thuringiensis (11); Bacillus mycoides (7); Bacillus paramycoides (6); Bacillus wiedmannii (4); Bacillus bombysepticus (3); Bacillus tropicus (2); Bacillus toyonensis (2); Bacillus albus (1); Bacillus proteolyticus (1); Bacillus pseudomycoides (1); Bacillus pacificus (1)	Bacillus (unnamed) (68)	4	11/11
+338F	806R	0	Bacillus cereus	covered only: targets + freshwater	Bacillus anthracis	-	Bacillus thuringiensis (11); Bacillus mycoides (7); Bacillus paramycoides (6); Bacillus wiedmannii (4); Bacillus bombysepticus (3); Bacillus tropicus (2); Bacillus toyonensis (2); Bacillus albus (1); Bacillus proteolyticus (1); Bacillus pseudomycoides (1); Bacillus pacificus (1)	Bacillus (unnamed) (68)	46	13/13
+338F	806R	0	Brucella abortus	covered only: targets + freshwater	Brucella suis	-	Brucella anthropi (4); Ochrobactrum anthropi 60a (1)	Brucella (unnamed) (17)	0	3/3
+338F	806R	0	Brucella suis	covered only: targets + freshwater	Brucella abortus	-	Brucella anthropi (4); Ochrobactrum anthropi 60a (1)	Brucella (unnamed) (17)	0	3/3
+338F	806R	0	Burkholderia pseudomallei	resolved	-	-	-	-	10	4/4
+338F	806R	0	Campylobacter coli	covered only: targets	Campylobacter jejuni	-	-	-	85	3/3
+338F	806R	0	Campylobacter jejuni	covered only: targets	Campylobacter coli	-	-	-	63	3/3
+338F	806R	0	Clostridioides difficile	resolved, check	-	-	-	Clostridioides (unnamed) (12)	12	12/12
+338F	806R	0	Clostridium botulinum	resolved, check	-	-	-	Clostridium (unnamed) (1)	1	9/9
+338F	806R	0	Clostridium perfringens	resolved	-	-	-	-	7	10/10
+338F	806R	0	Coxiella burnetii	no amplicon	-	-	-	-	0	0/1
+338F	806R	0	Enterococcus durans	covered only: targets + freshwater	Enterococcus faecium; Enterococcus hirae	-	Enterococcus rivorum (5)	Enterococcus (unnamed) (1)	0	6/6
+338F	806R	0	Enterococcus faecalis	resolved	-	-	-	-	31	4/4
+338F	806R	0	Enterococcus faecium	covered only: targets + freshwater	Enterococcus durans; Enterococcus hirae	-	Enterococcus rivorum (5)	Enterococcus (unnamed) (1)	110	6/6
+338F	806R	0	Enterococcus hirae	covered only: targets + freshwater	Enterococcus durans; Enterococcus faecium	-	Enterococcus rivorum (5)	Enterococcus (unnamed) (1)	17	5/6
+338F	806R	0	Escherichia coli	covered only: targets + freshwater	Shigella boydii; Shigella dysenteriae; Shigella flexneri; Shigella sonnei	-	Escherichia fergusonii (14); Escherichia albertii (9); Escherichia marmotae (3)	Escherichia (unnamed) (270)	1064	7/7
+338F	806R	0	Flavobacterium psychrophilum	resolved, check	-	-	-	Flavobacterium (unnamed) (1)	0	6/6
+338F	806R	0	Francisella tularensis	resolved	-	-	-	-	0	3/3
+338F	806R	0	Helicobacter pylori	resolved	-	-	-	-	0	2/2
+338F	806R	0	Klebsiella pneumoniae	resolved	-	-	-	-	8	8/8
+338F	806R	0	Legionella pneumophila	resolved	-	-	-	-	147	3/3
+338F	806R	0	Listeria innocua	covered only: targets + freshwater	Listeria monocytogenes	-	Listeria seeligeri (6); Listeria marthii (1)	-	3	6/6
+338F	806R	0	Listeria monocytogenes	covered only: targets + freshwater	Listeria innocua	-	Listeria seeligeri (6); Listeria marthii (1)	-	485	6/6
+338F	806R	0	Neisseria meningitidis	resolved	-	-	-	-	0	4/4
+338F	806R	0	Pseudomonas aeruginosa	resolved, check	-	-	-	Pseudomonas (unnamed) (19)	53	4/4
+338F	806R	0	Rickettsia prowazekii	resolved	-	-	-	-	0	1/1
+338F	806R	0	Salmonella enterica	covered only: targets	Salmonella enterica subsp. enterica serovar Typhi	-	-	-	1000	7/7
+338F	806R	0	Salmonella enterica subsp. enterica serovar Typhi	covered only: targets	Salmonella enterica	-	-	-	989	7/7
+338F	806R	0	Shigella boydii	covered only: targets + freshwater	Escherichia coli; Shigella dysenteriae; Shigella flexneri; Shigella sonnei	-	Escherichia fergusonii (14); Escherichia albertii (9); Escherichia marmotae (3)	Shigella (unnamed) (267)	3	7/7
+338F	806R	0	Shigella dysenteriae	covered only: targets + freshwater	Escherichia coli; Shigella boydii; Shigella flexneri; Shigella sonnei	-	Escherichia fergusonii (14); Escherichia albertii (9); Escherichia marmotae (3)	Shigella (unnamed) (267)	0	7/7
+338F	806R	0	Shigella flexneri	covered only: targets	Escherichia coli; Shigella boydii; Shigella dysenteriae; Shigella sonnei	-	-	Shigella (unnamed) (2)	0	7/7
+338F	806R	0	Shigella sonnei	covered only: targets + freshwater	Escherichia coli; Shigella boydii; Shigella dysenteriae; Shigella flexneri	-	Escherichia fergusonii (14); Escherichia albertii (9); Escherichia marmotae (3)	Shigella (unnamed) (269)	4	7/7
+338F	806R	0	Staphylococcus aureus	resolved	-	-	-	-	7	5/5
+338F	806R	0	Staphylococcus epidermidis	covered only: freshwater	-	-	Staphylococcus caprae (1)	Staphylococcus (unnamed) (24)	165	6/6
+338F	806R	0	Stenotrophomonas maltophilia	resolved, check	-	-	-	Stenotrophomonas (unnamed) (2)	8	4/4
+338F	806R	0	Streptococcus equi	resolved	-	-	-	-	0	6/6
+338F	806R	0	Streptococcus equinus	resolved	-	-	-	-	0	7/7
+338F	806R	0	Streptococcus pneumoniae	resolved	-	-	-	-	6	4/4
+338F	806R	0	Streptococcus suis	resolved	-	-	-	-	0	4/4
+338F	806R	0	Vibrio cholerae	covered only: freshwater	-	-	Vibrio metoecus (13)	Vibrio (unnamed) (13)	206	10/10
+338F	806R	0	Vibrio parahaemolyticus	covered only: freshwater	-	-	Vibrio campbellii (8); Vibrio harveyi (3); Vibrio rotiferianus (2)	Vibrio (unnamed) (10)	78	11/11
+338F	806R	0	Yersinia enterocolitica	resolved, check	-	-	-	Yersinia (unnamed) (7)	0	7/7
+338F	806R	0	Yersinia pestis	resolved	-	-	-	-	0	6/6
+338F	806R	2	Acinetobacter baumannii	resolved, check	-	-	-	Acinetobacter (unnamed) (16)	37	6/6
+338F	806R	2	Bacillus anthracis	covered only: targets + freshwater	Bacillus cereus	-	Bacillus thuringiensis (11); Bacillus mycoides (7); Bacillus paramycoides (6); Bacillus wiedmannii (4); Bacillus bombysepticus (3); Bacillus tropicus (2); Bacillus toyonensis (2); Bacillus albus (1); Bacillus proteolyticus (1); Bacillus pseudomycoides (1); Bacillus pacificus (1)	Bacillus (unnamed) (68)	4	11/11
+338F	806R	2	Bacillus cereus	covered only: targets + freshwater	Bacillus anthracis	-	Bacillus thuringiensis (11); Bacillus mycoides (7); Bacillus paramycoides (6); Bacillus wiedmannii (4); Bacillus bombysepticus (3); Bacillus tropicus (2); Bacillus toyonensis (2); Bacillus albus (1); Bacillus proteolyticus (1); Bacillus pseudomycoides (1); Bacillus pacificus (1)	Bacillus (unnamed) (68)	47	13/13
+338F	806R	2	Brucella abortus	covered only: targets + freshwater	Brucella suis	-	Brucella anthropi (4); Ochrobactrum anthropi 60a (1)	Brucella (unnamed) (17)	0	3/3
+338F	806R	2	Brucella suis	covered only: targets + freshwater	Brucella abortus	-	Brucella anthropi (4); Ochrobactrum anthropi 60a (1)	Brucella (unnamed) (17)	0	3/3
+338F	806R	2	Burkholderia pseudomallei	resolved	-	-	-	-	10	4/4
+338F	806R	2	Campylobacter coli	covered only: targets	Campylobacter jejuni	-	-	-	85	3/3
+338F	806R	2	Campylobacter jejuni	covered only: targets	Campylobacter coli	-	-	-	63	3/3
+338F	806R	2	Clostridioides difficile	resolved, check	-	-	-	Clostridioides (unnamed) (12)	12	12/12
+338F	806R	2	Clostridium botulinum	resolved, check	-	-	-	Clostridium (unnamed) (1)	1	9/9
+338F	806R	2	Clostridium perfringens	resolved	-	-	-	-	7	10/10
+338F	806R	2	Coxiella burnetii	resolved	-	-	-	-	0	1/1
+338F	806R	2	Enterococcus durans	covered only: targets + freshwater	Enterococcus faecium; Enterococcus hirae	-	Enterococcus rivorum (5)	Enterococcus (unnamed) (1)	0	6/6
+338F	806R	2	Enterococcus faecalis	resolved	-	-	-	-	31	4/4
+338F	806R	2	Enterococcus faecium	covered only: targets + freshwater	Enterococcus durans; Enterococcus hirae	-	Enterococcus rivorum (5)	Enterococcus (unnamed) (1)	110	6/6
+338F	806R	2	Enterococcus hirae	covered only: targets + freshwater	Enterococcus durans; Enterococcus faecium	-	Enterococcus rivorum (5)	Enterococcus (unnamed) (1)	17	5/6
+338F	806R	2	Escherichia coli	covered only: targets + freshwater	Shigella boydii; Shigella dysenteriae; Shigella flexneri; Shigella sonnei	-	Escherichia fergusonii (14); Escherichia albertii (9); Escherichia marmotae (3)	Escherichia (unnamed) (270)	1065	7/7
+338F	806R	2	Flavobacterium psychrophilum	resolved, check	-	-	-	Flavobacterium (unnamed) (1)	0	6/6
+338F	806R	2	Francisella tularensis	resolved	-	-	-	-	0	3/3
+338F	806R	2	Helicobacter pylori	resolved	-	-	-	-	0	2/2
+338F	806R	2	Klebsiella pneumoniae	resolved	-	-	-	-	8	8/8
+338F	806R	2	Legionella pneumophila	resolved	-	-	-	-	148	3/3
+338F	806R	2	Listeria innocua	covered only: targets + freshwater	Listeria monocytogenes	-	Listeria seeligeri (6); Listeria marthii (1)	-	3	6/6
+338F	806R	2	Listeria monocytogenes	covered only: targets + freshwater	Listeria innocua	-	Listeria seeligeri (6); Listeria marthii (1)	-	485	6/6
+338F	806R	2	Neisseria meningitidis	resolved	-	-	-	-	0	4/4
+338F	806R	2	Pseudomonas aeruginosa	resolved, check	-	-	-	Pseudomonas (unnamed) (19)	59	4/4
+338F	806R	2	Rickettsia prowazekii	resolved	-	-	-	-	0	1/1
+338F	806R	2	Salmonella enterica	covered only: targets	Salmonella enterica subsp. enterica serovar Typhi	-	-	-	1000	7/7
+338F	806R	2	Salmonella enterica subsp. enterica serovar Typhi	covered only: targets	Salmonella enterica	-	-	-	989	7/7
+338F	806R	2	Shigella boydii	covered only: targets + freshwater	Escherichia coli; Shigella dysenteriae; Shigella flexneri; Shigella sonnei	-	Escherichia fergusonii (14); Escherichia albertii (9); Escherichia marmotae (3)	Shigella (unnamed) (267)	3	7/7
+338F	806R	2	Shigella dysenteriae	covered only: targets + freshwater	Escherichia coli; Shigella boydii; Shigella flexneri; Shigella sonnei	-	Escherichia fergusonii (14); Escherichia albertii (9); Escherichia marmotae (3)	Shigella (unnamed) (267)	0	7/7
+338F	806R	2	Shigella flexneri	covered only: targets	Escherichia coli; Shigella boydii; Shigella dysenteriae; Shigella sonnei	-	-	Shigella (unnamed) (2)	0	7/7
+338F	806R	2	Shigella sonnei	covered only: targets + freshwater	Escherichia coli; Shigella boydii; Shigella dysenteriae; Shigella flexneri	-	Escherichia fergusonii (14); Escherichia albertii (9); Escherichia marmotae (3)	Shigella (unnamed) (269)	4	7/7
+338F	806R	2	Staphylococcus aureus	resolved	-	-	-	-	7	5/5
+338F	806R	2	Staphylococcus epidermidis	covered only: freshwater	-	-	Staphylococcus caprae (1)	Staphylococcus (unnamed) (24)	172	6/6
+338F	806R	2	Stenotrophomonas maltophilia	resolved, check	-	-	-	Stenotrophomonas (unnamed) (2)	8	4/4
+338F	806R	2	Streptococcus equi	resolved	-	-	-	-	0	6/6
+338F	806R	2	Streptococcus equinus	resolved	-	-	-	-	0	7/7
+338F	806R	2	Streptococcus pneumoniae	resolved	-	-	-	-	6	4/4
+338F	806R	2	Streptococcus suis	resolved	-	-	-	-	0	4/4
+338F	806R	2	Vibrio cholerae	covered only: freshwater	-	-	Vibrio metoecus (13)	Vibrio (unnamed) (13)	206	10/10
+338F	806R	2	Vibrio parahaemolyticus	covered only: freshwater	-	-	Vibrio campbellii (9); Vibrio harveyi (3); Vibrio rotiferianus (2)	Vibrio (unnamed) (10)	78	11/11
+338F	806R	2	Yersinia enterocolitica	resolved, check	-	-	-	Yersinia (unnamed) (7)	0	7/7
+338F	806R	2	Yersinia pestis	resolved	-	-	-	-	0	6/6
+515F_2	806R_2	0	Acinetobacter baumannii	no amplicon	-	-	-	-	0	0/6
+515F_2	806R_2	0	Bacillus anthracis	no amplicon	-	-	-	-	0	0/11
+515F_2	806R_2	0	Bacillus cereus	no amplicon	-	-	-	-	0	0/13
+515F_2	806R_2	0	Brucella abortus	no amplicon	-	-	-	-	0	0/3
+515F_2	806R_2	0	Brucella suis	no amplicon	-	-	-	-	0	0/3
+515F_2	806R_2	0	Burkholderia pseudomallei	no amplicon	-	-	-	-	0	0/4
+515F_2	806R_2	0	Campylobacter coli	no amplicon	-	-	-	-	0	0/3
+515F_2	806R_2	0	Campylobacter jejuni	no amplicon	-	-	-	-	0	0/3
+515F_2	806R_2	0	Clostridioides difficile	no amplicon	-	-	-	-	0	0/12
+515F_2	806R_2	0	Clostridium botulinum	no amplicon	-	-	-	-	0	0/9
+515F_2	806R_2	0	Clostridium perfringens	no amplicon	-	-	-	-	0	0/10
+515F_2	806R_2	0	Coxiella burnetii	no amplicon	-	-	-	-	0	0/1
+515F_2	806R_2	0	Enterococcus durans	no amplicon	-	-	-	-	0	0/6
+515F_2	806R_2	0	Enterococcus faecalis	no amplicon	-	-	-	-	0	0/4
+515F_2	806R_2	0	Enterococcus faecium	no amplicon	-	-	-	-	0	0/6
+515F_2	806R_2	0	Enterococcus hirae	no amplicon	-	-	-	-	0	0/6
+515F_2	806R_2	0	Escherichia coli	no amplicon	-	-	-	-	0	0/7
+515F_2	806R_2	0	Flavobacterium psychrophilum	no amplicon	-	-	-	-	0	0/6
+515F_2	806R_2	0	Francisella tularensis	no amplicon	-	-	-	-	0	0/3
+515F_2	806R_2	0	Helicobacter pylori	no amplicon	-	-	-	-	0	0/2
+515F_2	806R_2	0	Klebsiella pneumoniae	no amplicon	-	-	-	-	0	0/8
+515F_2	806R_2	0	Legionella pneumophila	no amplicon	-	-	-	-	0	0/3
+515F_2	806R_2	0	Listeria innocua	no amplicon	-	-	-	-	0	0/6
+515F_2	806R_2	0	Listeria monocytogenes	no amplicon	-	-	-	-	0	0/6
+515F_2	806R_2	0	Neisseria meningitidis	no amplicon	-	-	-	-	0	0/4
+515F_2	806R_2	0	Pseudomonas aeruginosa	no amplicon	-	-	-	-	0	0/4
+515F_2	806R_2	0	Rickettsia prowazekii	no amplicon	-	-	-	-	0	0/1
+515F_2	806R_2	0	Salmonella enterica	no amplicon	-	-	-	-	0	0/7
+515F_2	806R_2	0	Salmonella enterica subsp. enterica serovar Typhi	no amplicon	-	-	-	-	0	0/7
+515F_2	806R_2	0	Shigella boydii	no amplicon	-	-	-	-	0	0/7
+515F_2	806R_2	0	Shigella dysenteriae	no amplicon	-	-	-	-	0	0/7
+515F_2	806R_2	0	Shigella flexneri	no amplicon	-	-	-	-	0	0/7
+515F_2	806R_2	0	Shigella sonnei	no amplicon	-	-	-	-	0	0/7
+515F_2	806R_2	0	Staphylococcus aureus	no amplicon	-	-	-	-	0	0/5
+515F_2	806R_2	0	Staphylococcus epidermidis	no amplicon	-	-	-	-	0	0/6
+515F_2	806R_2	0	Stenotrophomonas maltophilia	no amplicon	-	-	-	-	0	0/4
+515F_2	806R_2	0	Streptococcus equi	no amplicon	-	-	-	-	0	0/6
+515F_2	806R_2	0	Streptococcus equinus	no amplicon	-	-	-	-	0	0/7
+515F_2	806R_2	0	Streptococcus pneumoniae	no amplicon	-	-	-	-	0	0/4
+515F_2	806R_2	0	Streptococcus suis	no amplicon	-	-	-	-	0	0/4
+515F_2	806R_2	0	Vibrio cholerae	no amplicon	-	-	-	-	0	0/10
+515F_2	806R_2	0	Vibrio parahaemolyticus	no amplicon	-	-	-	-	0	0/11
+515F_2	806R_2	0	Yersinia enterocolitica	no amplicon	-	-	-	-	0	0/7
+515F_2	806R_2	0	Yersinia pestis	no amplicon	-	-	-	-	0	0/6
+515F_2	806R_2	2	Acinetobacter baumannii	resolved, check	-	-	-	Acinetobacter (unnamed) (28)	63	6/6
+515F_2	806R_2	2	Bacillus anthracis	covered only: targets + freshwater	Bacillus cereus	-	Bacillus thuringiensis (13); Bacillus paramycoides (8); Bacillus mycoides (7); Bacillus wiedmannii (4); Bacillus toyonensis (3); Bacillus bombysepticus (3); Bacillus tropicus (2); Bacillus albus (1); Bacillus proteolyticus (1); Bacillus pseudomycoides (1); Bacillus pacificus (1)	Bacillus (unnamed) (70)	5	11/11
+515F_2	806R_2	2	Bacillus cereus	covered only: targets + freshwater	Bacillus anthracis	-	Bacillus thuringiensis (13); Bacillus paramycoides (8); Bacillus mycoides (7); Bacillus wiedmannii (4); Bacillus toyonensis (3); Bacillus bombysepticus (3); Bacillus tropicus (2); Bacillus albus (1); Bacillus proteolyticus (1); Bacillus pseudomycoides (1); Bacillus pacificus (1)	Bacillus (unnamed) (70)	57	13/13
+515F_2	806R_2	2	Brucella abortus	covered only: targets + freshwater	Brucella suis	-	Brucella anthropi (4); Ochrobactrum anthropi 60a (1)	Brucella (unnamed) (19)	0	3/3
+515F_2	806R_2	2	Brucella suis	covered only: targets + freshwater	Brucella abortus	-	Brucella anthropi (4); Ochrobactrum anthropi 60a (1)	Brucella (unnamed) (19)	0	3/3
+515F_2	806R_2	2	Burkholderia pseudomallei	covered only: freshwater	-	-	Burkholderia lata (2); Burkholderia cenocepacia (1); Burkholderia cepacia (1)	Burkholderia (unnamed) (5)	10	4/4
+515F_2	806R_2	2	Campylobacter coli	covered only: targets	Campylobacter jejuni	-	-	-	85	3/3
+515F_2	806R_2	2	Campylobacter jejuni	covered only: targets	Campylobacter coli	-	-	-	70	3/3
+515F_2	806R_2	2	Clostridioides difficile	resolved, check	-	-	-	Clostridioides (unnamed) (12)	12	12/12
+515F_2	806R_2	2	Clostridium botulinum	resolved, check	-	-	-	Clostridium (unnamed) (1)	1	9/9
+515F_2	806R_2	2	Clostridium perfringens	resolved	-	-	-	-	7	10/10
+515F_2	806R_2	2	Coxiella burnetii	resolved	-	-	-	-	0	1/1
+515F_2	806R_2	2	Enterococcus durans	covered only: targets + freshwater	Enterococcus faecalis; Enterococcus faecium; Enterococcus hirae	-	Enterococcus rivorum (6); Enterococcus mundtii (2); Enterococcus lactis (1)	Enterococcus (unnamed) (1)	0	6/6
+515F_2	806R_2	2	Enterococcus faecalis	covered only: targets + freshwater	Enterococcus durans; Enterococcus faecium; Enterococcus hirae	-	Enterococcus rivorum (6); Enterococcus mundtii (2); Enterococcus lactis (1)	Enterococcus (unnamed) (1)	32	4/4
+515F_2	806R_2	2	Enterococcus faecium	covered only: targets + freshwater	Enterococcus durans; Enterococcus faecalis; Enterococcus hirae	-	Enterococcus rivorum (6); Enterococcus mundtii (2); Enterococcus lactis (1)	Enterococcus (unnamed) (1)	111	6/6
+515F_2	806R_2	2	Enterococcus hirae	covered only: targets + freshwater	Enterococcus durans; Enterococcus faecalis; Enterococcus faecium	-	Enterococcus rivorum (6); Enterococcus mundtii (2); Enterococcus lactis (1)	Enterococcus (unnamed) (1)	17	5/6
+515F_2	806R_2	2	Escherichia coli	covered only: targets + freshwater	Shigella boydii; Shigella dysenteriae; Shigella flexneri; Shigella sonnei	-	Escherichia fergusonii (18); Escherichia albertii (12); Escherichia marmotae (3)	Escherichia (unnamed) (295)	1134	7/7
+515F_2	806R_2	2	Flavobacterium psychrophilum	resolved, check	-	-	-	Flavobacterium (unnamed) (32)	0	6/6
+515F_2	806R_2	2	Francisella tularensis	resolved	-	-	-	-	2	3/3
+515F_2	806R_2	2	Helicobacter pylori	resolved	-	-	-	-	0	2/2
+515F_2	806R_2	2	Klebsiella pneumoniae	covered only: freshwater	-	Enterobacter hormaechei (34); Enterobacter asburiae (30); Enterobacter ludwigii (21); Lelliottia (20); Pantoea agglomerans (20); Leclercia adecarboxylata (20); Enterobacter kobei (18); Enterobacter mori (16); Scandinavium (12); Enterobacter cloacae (12); Huaxiibacter (9); Siccibacter (8); Enterobacter roggenkampii (8); Buttiauxella (6); Kluyvera--other (6); Lelliottia jeotgali (5); Enterobacter hormaechei subsp. xiangfangensis (4); Enterobacter--other+Klebsiella--other (4); Kluyvera (4); Kluyvera ascorbata (4); Enterobacter (3); Enterobacter soli (3); Serratia (3); Lelliottia amnigena (3); Kluyvera cryocrescens (3); Buttiauxella agrestis (3); Buttiauxella izardii (2); Enterobacter cancerogenus (2); Enterobacter hormaechei subsp. steigerwaltii (1); Erwinia (1); Erwinia persicina (1); Kluyvera intermedia (1); Enterobacter quasiroggenkampii (1); Enterobacter bugandensis (1); Dryocola (1); Enterobacter quasihormaechei (1)	Klebsiella quasipneumoniae (27); Klebsiella aerogenes (20); Klebsiella variicola (13); Klebsiella quasipneumoniae subsp. similipneumoniae (8); Klebsiella huaxiensis (2); Klebsiella quasipneumoniae subsp. quasipneumoniae (2); Kluyvera cryocrescens (1); Klebsiella terrigena (1)	Klebsiella (unnamed) (122)	160	8/8
+515F_2	806R_2	2	Legionella pneumophila	resolved, check	-	-	-	Legionella (unnamed) (1)	202	3/3
+515F_2	806R_2	2	Listeria innocua	covered only: targets + freshwater	Listeria monocytogenes	-	Listeria seeligeri (6); Listeria marthii (1)	Listeria (unnamed) (1)	3	6/6
+515F_2	806R_2	2	Listeria monocytogenes	covered only: targets + freshwater	Listeria innocua	-	Listeria seeligeri (6); Listeria marthii (1)	Listeria (unnamed) (1)	485	6/6
+515F_2	806R_2	2	Neisseria meningitidis	resolved	-	-	-	-	0	4/4
+515F_2	806R_2	2	Pseudomonas aeruginosa	resolved, check	-	-	-	Pseudomonas (unnamed) (21)	77	4/4
+515F_2	806R_2	2	Rickettsia prowazekii	resolved, check	-	-	-	Rickettsia (unnamed) (2)	0	1/1
+515F_2	806R_2	2	Salmonella enterica	covered only: targets + freshwater	Salmonella enterica subsp. enterica serovar Typhi	Yokenella (1); Phytobacter diazotrophicus (1); Pantoea agglomerans (1); Levinea (1)	-	-	1108	7/7
+515F_2	806R_2	2	Salmonella enterica subsp. enterica serovar Typhi	covered only: targets + freshwater	Salmonella enterica	Yokenella (1); Phytobacter diazotrophicus (1); Pantoea agglomerans (1); Levinea (1)	-	-	1108	7/7
+515F_2	806R_2	2	Shigella boydii	covered only: targets + freshwater	Escherichia coli; Shigella dysenteriae; Shigella flexneri; Shigella sonnei	-	Escherichia fergusonii (18); Escherichia albertii (12); Escherichia marmotae (3)	Shigella (unnamed) (292)	3	7/7
+515F_2	806R_2	2	Shigella dysenteriae	covered only: targets + freshwater	Escherichia coli; Shigella boydii; Shigella flexneri; Shigella sonnei	-	Escherichia fergusonii (18); Escherichia albertii (12); Escherichia marmotae (3)	Shigella (unnamed) (292)	0	7/7
+515F_2	806R_2	2	Shigella flexneri	covered only: targets + freshwater	Escherichia coli; Shigella boydii; Shigella dysenteriae; Shigella sonnei	-	Escherichia fergusonii (18); Escherichia albertii (12); Escherichia marmotae (3)	Shigella (unnamed) (292)	7	7/7
+515F_2	806R_2	2	Shigella sonnei	covered only: targets + freshwater	Escherichia coli; Shigella boydii; Shigella dysenteriae; Shigella flexneri	-	Escherichia fergusonii (18); Escherichia albertii (12); Escherichia marmotae (3)	Shigella (unnamed) (292)	4	7/7
+515F_2	806R_2	2	Staphylococcus aureus	covered only: targets + freshwater	Staphylococcus epidermidis	-	Staphylococcus pasteuri (30); Staphylococcus warneri (25); Staphylococcus hominis (5); Staphylococcus caprae (2); Staphylococcus hominis subsp. novobiosepticus (2); Staphylococcus capitis subsp. capitis (1); Staphylococcus hominis subsp. hominis (1)	Staphylococcus (unnamed) (42)	9	5/5
+515F_2	806R_2	2	Staphylococcus epidermidis	covered only: targets + freshwater	Staphylococcus aureus	-	Staphylococcus pasteuri (30); Staphylococcus warneri (25); Staphylococcus hominis (5); Staphylococcus caprae (2); Staphylococcus hominis subsp. novobiosepticus (2); Staphylococcus capitis subsp. capitis (1); Staphylococcus hominis subsp. hominis (1)	Staphylococcus (unnamed) (42)	209	6/6
+515F_2	806R_2	2	Stenotrophomonas maltophilia	covered only: freshwater	-	-	[Pseudomonas] geniculata (9); [Pseudomonas] hibiscicola (5); Stenotrophomonas hibiscicola (1); Microcoleus anatoxicus PTRS2 (1); Stenotrophomonas geniculata (1); Stenotrophomonas muris (1)	Stenotrophomonas (unnamed) (15)	50	4/4
+515F_2	806R_2	2	Streptococcus equi	resolved	-	-	-	-	0	6/6
+515F_2	806R_2	2	Streptococcus equinus	resolved	-	-	-	-	0	7/7
+515F_2	806R_2	2	Streptococcus pneumoniae	resolved	-	-	-	-	6	4/4
+515F_2	806R_2	2	Streptococcus suis	resolved	-	-	-	-	0	4/4
+515F_2	806R_2	2	Vibrio cholerae	covered only: freshwater	-	-	Vibrio metoecus (17)	Vibrio (unnamed) (13)	223	10/10
+515F_2	806R_2	2	Vibrio parahaemolyticus	covered only: freshwater	-	-	Vibrio campbellii (9); Vibrio sinaloensis (9); Vibrio harveyi (3); Vibrio brasiliensis (3); Vibrio rotiferianus (2); Vibrio tubiashii (2); Vibrio fluvialis (2); Vibrio sagamiensis (1)	Vibrio (unnamed) (17)	109	11/11
+515F_2	806R_2	2	Yersinia enterocolitica	covered only: targets + freshwater	Yersinia pestis	Serratia--other (37); Serratia plymuthica (11); Rahnella aquatilis CIP 78.65 = ATCC 33071 (8); Serratia liquefaciens (7); Rahnella (4); Rouxiella (2); Serratia proteamaculans (2); Rahnella aquatilis (1)	Yersinia massiliensis (3); Yersinia kristensenii (2)	Yersinia (unnamed) (15)	0	7/7
+515F_2	806R_2	2	Yersinia pestis	covered only: targets + freshwater	Yersinia enterocolitica	Serratia--other (37); Serratia plymuthica (11); Rahnella aquatilis CIP 78.65 = ATCC 33071 (8); Serratia liquefaciens (7); Rahnella (4); Rouxiella (2); Serratia proteamaculans (2); Rahnella aquatilis (1)	Yersinia massiliensis (3); Yersinia kristensenii (2)	Yersinia (unnamed) (15)	0	6/6
+799F	1193R	0	Acinetobacter baumannii	no amplicon	-	-	-	-	0	0/6
+799F	1193R	0	Bacillus anthracis	covered only: freshwater	-	-	Bacillus paramycoides (8); Bacillus tropicus (2); Bacillus pacificus (1); Bacillus albus (1)	Bacillus (unnamed) (10)	1	11/11
+799F	1193R	0	Bacillus cereus	covered only: freshwater	-	-	Bacillus thuringiensis (6); Bacillus wiedmannii (4); Bacillus bombysepticus (3); Bacillus toyonensis (2); Bacillus proteolyticus (1)	Bacillus (unnamed) (34)	37	13/13
+799F	1193R	0	Brucella abortus	covered only: targets	Brucella suis	-	-	-	0	3/3
+799F	1193R	0	Brucella suis	covered only: targets	Brucella abortus	-	-	-	0	3/3
+799F	1193R	0	Burkholderia pseudomallei	resolved	-	-	-	-	10	4/4
+799F	1193R	0	Campylobacter coli	no amplicon	-	-	-	-	0	0/3
+799F	1193R	0	Campylobacter jejuni	no amplicon	-	-	-	-	0	0/3
+799F	1193R	0	Clostridioides difficile	resolved	-	-	-	-	7	12/12
+799F	1193R	0	Clostridium botulinum	resolved, check	-	-	-	Clostridium (unnamed) (1)	1	9/9
+799F	1193R	0	Clostridium perfringens	resolved	-	-	-	-	6	10/10
+799F	1193R	0	Coxiella burnetii	no amplicon	-	-	-	-	0	0/1
+799F	1193R	0	Enterococcus durans	covered only: targets + freshwater	Enterococcus faecium; Enterococcus hirae	-	Enterococcus mundtii (1)	-	0	6/6
+799F	1193R	0	Enterococcus faecalis	resolved	-	-	-	-	26	4/4
+799F	1193R	0	Enterococcus faecium	covered only: targets	Enterococcus durans; Enterococcus hirae	-	-	-	107	6/6
+799F	1193R	0	Enterococcus hirae	covered only: targets + freshwater	Enterococcus durans; Enterococcus faecium	-	Enterococcus mundtii (1)	-	16	5/6
+799F	1193R	0	Escherichia coli	covered only: targets + freshwater	Shigella dysenteriae; Shigella flexneri; Shigella sonnei	-	Escherichia albertii (54); Escherichia fergusonii (5)	Escherichia (unnamed) (213)	680	7/7
+799F	1193R	0	Flavobacterium psychrophilum	resolved, check	-	-	-	Flavobacterium (unnamed) (29)	0	6/6
+799F	1193R	0	Francisella tularensis	no amplicon	-	-	-	-	0	0/3
+799F	1193R	0	Helicobacter pylori	no amplicon	-	-	-	-	0	0/2
+799F	1193R	0	Klebsiella pneumoniae	covered only: freshwater	-	Enterobacter cloacae (3); Enterobacter (1); Enterobacter asburiae (1)	-	Klebsiella (unnamed) (11)	46	8/8
+799F	1193R	0	Legionella pneumophila	no amplicon	-	-	-	-	0	0/3
+799F	1193R	0	Listeria innocua	covered only: targets + freshwater	Listeria monocytogenes	-	Listeria seeligeri (6)	-	2	6/6
+799F	1193R	0	Listeria monocytogenes	covered only: targets + freshwater	Listeria innocua	-	Listeria seeligeri (6)	-	484	6/6
+799F	1193R	0	Neisseria meningitidis	resolved	-	-	-	-	0	4/4
+799F	1193R	0	Pseudomonas aeruginosa	resolved, check	-	-	-	Pseudomonas (unnamed) (20)	68	4/4
+799F	1193R	0	Rickettsia prowazekii	no amplicon	-	-	-	-	0	0/1
+799F	1193R	0	Salmonella enterica	resolved	-	-	-	-	208	7/7
+799F	1193R	0	Salmonella enterica subsp. enterica serovar Typhi	resolved	-	-	-	-	285	7/7
+799F	1193R	0	Shigella boydii	no amplicon	-	-	-	-	0	0/7
+799F	1193R	0	Shigella dysenteriae	covered only: targets + freshwater	Escherichia coli; Shigella flexneri; Shigella sonnei	Kosakonia (8); Escherichia hermannii (3)	Escherichia fergusonii (10); Escherichia marmotae (3); Escherichia ruysiae (1)	Shigella (unnamed) (82)	0	7/7
+799F	1193R	0	Shigella flexneri	covered only: targets + freshwater	Escherichia coli; Shigella dysenteriae; Shigella sonnei	-	Escherichia albertii (54); Escherichia fergusonii (5)	Shigella (unnamed) (213)	1	7/7
+799F	1193R	0	Shigella sonnei	covered only: targets + freshwater	Escherichia coli; Shigella dysenteriae; Shigella flexneri	Kosakonia (8); Escherichia hermannii (3)	Escherichia albertii (54); Escherichia fergusonii (15); Escherichia marmotae (3); Escherichia ruysiae (1)	Shigella (unnamed) (295)	4	7/7
+799F	1193R	0	Staphylococcus aureus	covered only: freshwater	-	-	Staphylococcus haemolyticus (1)	Staphylococcus (unnamed) (3)	8	5/5
+799F	1193R	0	Staphylococcus epidermidis	covered only: freshwater	-	-	Staphylococcus caprae (2)	Staphylococcus (unnamed) (23)	140	6/6
+799F	1193R	0	Stenotrophomonas maltophilia	covered only: freshwater	-	-	[Pseudomonas] hibiscicola (7); [Pseudomonas] geniculata (7); Stenotrophomonas riyadhensis (4); Stenotrophomonas lactitubi (4); Stenotrophomonas sepilia (4); Stenotrophomonas indicatrix (2); Stenotrophomonas bentonitica (1); Stenotrophomonas hibiscicola (1); Stenotrophomonas pavanii (1); Microcoleus anatoxicus PTRS2 (1); Stenotrophomonas geniculata (1)	Stenotrophomonas (unnamed) (55)	72	4/4
+799F	1193R	0	Streptococcus equi	resolved	-	-	-	-	0	6/6
+799F	1193R	0	Streptococcus equinus	resolved	-	-	-	-	0	7/7
+799F	1193R	0	Streptococcus pneumoniae	resolved	-	-	-	-	0	4/4
+799F	1193R	0	Streptococcus suis	resolved	-	-	-	-	0	4/4
+799F	1193R	0	Vibrio cholerae	no amplicon	-	-	-	-	0	0/10
+799F	1193R	0	Vibrio parahaemolyticus	no amplicon	-	-	-	-	0	0/11
+799F	1193R	0	Yersinia enterocolitica	resolved	-	-	-	-	0	7/7
+799F	1193R	0	Yersinia pestis	resolved	-	-	-	-	0	6/6
+799F	1193R	2	Acinetobacter baumannii	covered only: freshwater	-	-	Acinetobacter junii (15); Acinetobacter venetianus (8); Acinetobacter modestus (1); Benthochromis melanoides (1)	Acinetobacter (unnamed) (119)	61	6/6
+799F	1193R	2	Bacillus anthracis	covered only: freshwater	-	-	Bacillus paramycoides (8); Bacillus tropicus (2); Bacillus pacificus (1); Bacillus albus (1)	Bacillus (unnamed) (10)	1	11/11
+799F	1193R	2	Bacillus cereus	covered only: freshwater	-	-	Bacillus thuringiensis (6); Bacillus wiedmannii (4); Bacillus bombysepticus (3); Bacillus toyonensis (2); Bacillus proteolyticus (1)	Bacillus (unnamed) (34)	37	13/13
+799F	1193R	2	Brucella abortus	covered only: targets	Brucella suis	-	-	-	0	3/3
+799F	1193R	2	Brucella suis	covered only: targets	Brucella abortus	-	-	-	0	3/3
+799F	1193R	2	Burkholderia pseudomallei	resolved	-	-	-	-	10	4/4
+799F	1193R	2	Campylobacter coli	covered only: freshwater	-	-	Campylobacter lari (5); Campylobacter lari RM16701 (3); Campylobacter lari RM16712 (3); Campylobacter lari subsp. concheus (2)	-	3	3/3
+799F	1193R	2	Campylobacter jejuni	covered only: freshwater	-	-	Campylobacter volucris (1)	-	14	3/3
+799F	1193R	2	Clostridioides difficile	resolved	-	-	-	-	7	12/12
+799F	1193R	2	Clostridium botulinum	resolved, check	-	-	-	Clostridium (unnamed) (1)	1	9/9
+799F	1193R	2	Clostridium perfringens	resolved	-	-	-	-	6	10/10
+799F	1193R	2	Coxiella burnetii	resolved	-	-	-	-	0	1/1
+799F	1193R	2	Enterococcus durans	covered only: targets + freshwater	Enterococcus faecium; Enterococcus hirae	-	Enterococcus mundtii (1)	-	0	6/6
+799F	1193R	2	Enterococcus faecalis	resolved	-	-	-	-	26	4/4
+799F	1193R	2	Enterococcus faecium	covered only: targets	Enterococcus durans; Enterococcus hirae	-	-	-	107	6/6
+799F	1193R	2	Enterococcus hirae	covered only: targets + freshwater	Enterococcus durans; Enterococcus faecium	-	Enterococcus mundtii (1)	-	16	6/6
+799F	1193R	2	Escherichia coli	covered only: targets + freshwater	Shigella boydii; Shigella dysenteriae; Shigella flexneri; Shigella sonnei	-	Escherichia albertii (54); Escherichia fergusonii (5)	Escherichia (unnamed) (216)	682	7/7
+799F	1193R	2	Flavobacterium psychrophilum	resolved, check	-	-	-	Flavobacterium (unnamed) (29)	0	6/6
+799F	1193R	2	Francisella tularensis	resolved	-	-	-	-	0	2/3
+799F	1193R	2	Helicobacter pylori	resolved	-	-	-	-	0	2/2
+799F	1193R	2	Klebsiella pneumoniae	covered only: freshwater	-	Enterobacter cloacae (3); Enterobacter (1); Enterobacter asburiae (1)	-	Klebsiella (unnamed) (11)	46	8/8
+799F	1193R	2	Legionella pneumophila	resolved, check	-	-	-	Legionella (unnamed) (1)	207	3/3
+799F	1193R	2	Listeria innocua	covered only: targets + freshwater	Listeria monocytogenes	-	Listeria seeligeri (6)	-	2	6/6
+799F	1193R	2	Listeria monocytogenes	covered only: targets + freshwater	Listeria innocua	-	Listeria seeligeri (6)	-	484	6/6
+799F	1193R	2	Neisseria meningitidis	resolved	-	-	-	-	0	4/4
+799F	1193R	2	Pseudomonas aeruginosa	resolved, check	-	-	-	Pseudomonas (unnamed) (20)	69	4/4
+799F	1193R	2	Rickettsia prowazekii	resolved	-	-	-	-	0	1/1
+799F	1193R	2	Salmonella enterica	resolved	-	-	-	-	208	7/7
+799F	1193R	2	Salmonella enterica subsp. enterica serovar Typhi	resolved	-	-	-	-	285	7/7
+799F	1193R	2	Shigella boydii	covered only: targets + freshwater	Escherichia coli; Shigella dysenteriae; Shigella flexneri; Shigella sonnei	-	Escherichia albertii (54); Escherichia fergusonii (5)	Shigella (unnamed) (216)	1	7/7
+799F	1193R	2	Shigella dysenteriae	covered only: targets + freshwater	Escherichia coli; Shigella boydii; Shigella flexneri; Shigella sonnei	Kosakonia (9); Escherichia hermannii (3)	Escherichia fergusonii (10); Escherichia marmotae (3); Escherichia ruysiae (1)	Shigella (unnamed) (86)	0	7/7
+799F	1193R	2	Shigella flexneri	covered only: targets + freshwater	Escherichia coli; Shigella boydii; Shigella dysenteriae; Shigella sonnei	-	Escherichia albertii (54); Escherichia fergusonii (5)	Shigella (unnamed) (216)	1	7/7
+799F	1193R	2	Shigella sonnei	covered only: targets + freshwater	Escherichia coli; Shigella boydii; Shigella dysenteriae; Shigella flexneri	Kosakonia (9); Escherichia hermannii (3)	Escherichia albertii (54); Escherichia fergusonii (15); Escherichia marmotae (3); Escherichia ruysiae (1)	Shigella (unnamed) (302)	4	7/7
+799F	1193R	2	Staphylococcus aureus	covered only: freshwater	-	-	Staphylococcus haemolyticus (1)	Staphylococcus (unnamed) (3)	8	5/5
+799F	1193R	2	Staphylococcus epidermidis	covered only: freshwater	-	-	Staphylococcus caprae (2)	Staphylococcus (unnamed) (23)	140	6/6
+799F	1193R	2	Stenotrophomonas maltophilia	covered only: freshwater	-	-	[Pseudomonas] hibiscicola (7); [Pseudomonas] geniculata (7); Stenotrophomonas riyadhensis (4); Stenotrophomonas lactitubi (4); Stenotrophomonas sepilia (4); Stenotrophomonas indicatrix (2); Stenotrophomonas bentonitica (1); Stenotrophomonas hibiscicola (1); Stenotrophomonas pavanii (1); Microcoleus anatoxicus PTRS2 (1); Stenotrophomonas geniculata (1)	Stenotrophomonas (unnamed) (55)	72	4/4
+799F	1193R	2	Streptococcus equi	resolved	-	-	-	-	0	6/6
+799F	1193R	2	Streptococcus equinus	resolved	-	-	-	-	0	7/7
+799F	1193R	2	Streptococcus pneumoniae	resolved	-	-	-	-	0	4/4
+799F	1193R	2	Streptococcus suis	resolved	-	-	-	-	0	4/4
+799F	1193R	2	Vibrio cholerae	resolved	-	-	-	-	110	10/10
+799F	1193R	2	Vibrio parahaemolyticus	covered only: freshwater	-	-	Vibrio alginolyticus (17); Vibrio campbellii (9); Vibrio harveyi (3); Vibrio owensii (2); Vibrio rotiferianus (2); Vibrio tubiashii (2); Vibrio neocaledonicus (1); Vibrio jasicida (1); Vibrio chemaguriensis (1); Vibrio rumoiensis (1)	Vibrio (unnamed) (9)	113	11/11
+799F	1193R	2	Yersinia enterocolitica	resolved	-	-	-	-	0	7/7
+799F	1193R	2	Yersinia pestis	resolved	-	-	-	-	0	6/6
+926F	1392R	0	Acinetobacter baumannii	covered only: freshwater	-	-	Acinetobacter junii (15)	Acinetobacter (unnamed) (46)	60	6/6
+926F	1392R	0	Bacillus anthracis	covered only: freshwater	-	-	Bacillus paramycoides (8); Bacillus tropicus (2); Bacillus pacificus (1); Bacillus thuringiensis (1)	Bacillus (unnamed) (7)	1	11/11
+926F	1392R	0	Bacillus cereus	covered only: freshwater	-	-	Bacillus thuringiensis (5); Bacillus wiedmannii (5); Bacillus bombysepticus (3); Bacillus toyonensis (2); Bacillus proteolyticus (1)	Bacillus (unnamed) (28)	27	13/13
+926F	1392R	0	Brucella abortus	covered only: targets	Brucella suis	-	-	-	0	3/3
+926F	1392R	0	Brucella suis	covered only: targets	Brucella abortus	-	-	-	0	3/3
+926F	1392R	0	Burkholderia pseudomallei	resolved	-	-	-	-	10	4/4
+926F	1392R	0	Campylobacter coli	no amplicon	-	-	-	-	0	0/3
+926F	1392R	0	Campylobacter jejuni	no amplicon	-	-	-	-	0	0/3
+926F	1392R	0	Clostridioides difficile	resolved, check	-	-	-	Clostridioides (unnamed) (12)	8	12/12
+926F	1392R	0	Clostridium botulinum	resolved, check	-	-	-	Clostridium (unnamed) (1)	1	9/9
+926F	1392R	0	Clostridium perfringens	resolved	-	-	-	-	2	10/10
+926F	1392R	0	Coxiella burnetii	no amplicon	-	-	-	-	0	0/1
+926F	1392R	0	Enterococcus durans	covered only: freshwater	-	-	Enterococcus mundtii (1)	-	0	6/6
+926F	1392R	0	Enterococcus faecalis	resolved	-	-	-	-	25	4/4
+926F	1392R	0	Enterococcus faecium	resolved	-	-	-	-	77	6/6
+926F	1392R	0	Enterococcus hirae	resolved	-	-	-	-	16	5/6
+926F	1392R	0	Escherichia coli	covered only: targets + freshwater	Salmonella enterica subsp. enterica serovar Typhi; Shigella dysenteriae; Shigella flexneri; Shigella sonnei	-	Escherichia albertii (50); Escherichia fergusonii (4)	Escherichia (unnamed) (184)	654	7/7
+926F	1392R	0	Flavobacterium psychrophilum	resolved, check	-	-	-	Flavobacterium (unnamed) (13)	0	6/6
+926F	1392R	0	Francisella tularensis	resolved	-	-	-	-	0	3/3
+926F	1392R	0	Helicobacter pylori	no amplicon	-	-	-	-	0	0/2
+926F	1392R	0	Klebsiella pneumoniae	covered only: freshwater	-	-	Klebsiella variicola (2)	Klebsiella (unnamed) (15)	51	8/8
+926F	1392R	0	Legionella pneumophila	resolved, check	-	-	-	Legionella (unnamed) (2)	212	3/3
+926F	1392R	0	Listeria innocua	resolved	-	-	-	-	2	6/6
+926F	1392R	0	Listeria monocytogenes	resolved	-	-	-	-	484	6/6
+926F	1392R	0	Neisseria meningitidis	resolved	-	-	-	-	0	4/4
+926F	1392R	0	Pseudomonas aeruginosa	covered only: freshwater	-	-	Pseudomonas mendocina (21); Pseudomonas oleovorans (1)	Pseudomonas (unnamed) (13)	54	4/4
+926F	1392R	0	Rickettsia prowazekii	no amplicon	-	-	-	-	0	0/1
+926F	1392R	0	Salmonella enterica	covered only: freshwater	-	Escherichia albertii (3)	-	-	202	7/7
+926F	1392R	0	Salmonella enterica subsp. enterica serovar Typhi	covered only: targets + freshwater	Escherichia coli; Shigella dysenteriae; Shigella flexneri; Shigella sonnei	Escherichia fergusonii (6); Escherichia marmotae (2); Escherichia ruysiae (1)	-	-	253	7/7
+926F	1392R	0	Shigella boydii	resolved	-	-	-	-	0	7/7
+926F	1392R	0	Shigella dysenteriae	covered only: targets + freshwater	Escherichia coli; Salmonella enterica subsp. enterica serovar Typhi; Shigella flexneri; Shigella sonnei	-	Escherichia fergusonii (6); Escherichia marmotae (2); Escherichia ruysiae (1)	Shigella (unnamed) (57)	0	7/7
+926F	1392R	0	Shigella flexneri	covered only: targets + freshwater	Escherichia coli; Salmonella enterica subsp. enterica serovar Typhi; Shigella dysenteriae; Shigella sonnei	-	Escherichia albertii (50); Escherichia fergusonii (4)	Shigella (unnamed) (184)	1	7/7
+926F	1392R	0	Shigella sonnei	covered only: targets + freshwater	Escherichia coli; Salmonella enterica subsp. enterica serovar Typhi; Shigella dysenteriae; Shigella flexneri	-	Escherichia albertii (50); Escherichia fergusonii (10); Escherichia marmotae (2); Escherichia ruysiae (1)	Shigella (unnamed) (241)	4	7/7
+926F	1392R	0	Staphylococcus aureus	resolved, check	-	-	-	Staphylococcus (unnamed) (1)	6	5/5
+926F	1392R	0	Staphylococcus epidermidis	resolved, check	-	-	-	Staphylococcus (unnamed) (10)	75	6/6
+926F	1392R	0	Stenotrophomonas maltophilia	covered only: freshwater	-	-	[Pseudomonas] hibiscicola (7); [Pseudomonas] geniculata (7); Stenotrophomonas riyadhensis (4); Stenotrophomonas sepilia (4); Stenotrophomonas lactitubi (3); Stenotrophomonas indicatrix (2); Stenotrophomonas lacuserhaii (1); Stenotrophomonas pavanii (1); Microcoleus anatoxicus PTRS2 (1); Stenotrophomonas pennii (1); Stenotrophomonas geniculata (1)	Stenotrophomonas (unnamed) (48)	65	4/4
+926F	1392R	0	Streptococcus equi	resolved	-	-	-	-	0	6/6
+926F	1392R	0	Streptococcus equinus	resolved	-	-	-	-	0	7/7
+926F	1392R	0	Streptococcus pneumoniae	resolved	-	-	-	-	0	4/4
+926F	1392R	0	Streptococcus suis	resolved	-	-	-	-	0	4/4
+926F	1392R	0	Vibrio cholerae	covered only: freshwater	-	-	Vibrio metoecus (12); Vibrio mimicus (9)	Vibrio (unnamed) (6)	195	10/10
+926F	1392R	0	Vibrio parahaemolyticus	covered only: freshwater	-	-	Vibrio alginolyticus (16); Vibrio chemaguriensis (1); Vibrio neocaledonicus (1)	Vibrio (unnamed) (7)	108	11/11
+926F	1392R	0	Yersinia enterocolitica	resolved	-	-	-	-	0	7/7
+926F	1392R	0	Yersinia pestis	resolved	-	-	-	-	0	6/6
+926F	1392R	2	Acinetobacter baumannii	covered only: freshwater	-	-	Acinetobacter junii (15)	Acinetobacter (unnamed) (48)	60	6/6
+926F	1392R	2	Bacillus anthracis	covered only: freshwater	-	-	Bacillus paramycoides (8); Bacillus thuringiensis (2); Bacillus tropicus (2); Bacillus pacificus (1)	Bacillus (unnamed) (7)	1	11/11
+926F	1392R	2	Bacillus cereus	covered only: freshwater	-	-	Bacillus thuringiensis (5); Bacillus wiedmannii (5); Bacillus bombysepticus (3); Bacillus toyonensis (2); Bacillus proteolyticus (1)	Bacillus (unnamed) (28)	27	13/13
+926F	1392R	2	Brucella abortus	covered only: targets	Brucella suis	-	-	-	0	3/3
+926F	1392R	2	Brucella suis	covered only: targets	Brucella abortus	-	-	-	0	3/3
+926F	1392R	2	Burkholderia pseudomallei	resolved	-	-	-	-	10	4/4
+926F	1392R	2	Campylobacter coli	covered only: freshwater	-	-	Campylobacter lari (5); Campylobacter lari RM16701 (3); Campylobacter lari RM16712 (3); Campylobacter lari subsp. concheus (2)	-	3	3/3
+926F	1392R	2	Campylobacter jejuni	covered only: freshwater	-	-	Campylobacter novaezeelandiae (3); Campylobacter volucris (2)	Campylobacter (unnamed) (7)	49	3/3
+926F	1392R	2	Clostridioides difficile	resolved, check	-	-	-	Clostridioides (unnamed) (12)	8	12/12
+926F	1392R	2	Clostridium botulinum	resolved, check	-	-	-	Clostridium (unnamed) (1)	1	9/9
+926F	1392R	2	Clostridium perfringens	resolved	-	-	-	-	2	10/10
+926F	1392R	2	Coxiella burnetii	resolved	-	-	-	-	0	1/1
+926F	1392R	2	Enterococcus durans	covered only: freshwater	-	-	Enterococcus mundtii (1)	-	0	6/6
+926F	1392R	2	Enterococcus faecalis	resolved	-	-	-	-	25	4/4
+926F	1392R	2	Enterococcus faecium	resolved	-	-	-	-	77	6/6
+926F	1392R	2	Enterococcus hirae	resolved	-	-	-	-	16	5/6
+926F	1392R	2	Escherichia coli	covered only: targets + freshwater	Salmonella enterica subsp. enterica serovar Typhi; Shigella dysenteriae; Shigella flexneri; Shigella sonnei	-	Escherichia albertii (50); Escherichia fergusonii (4)	Escherichia (unnamed) (188)	654	7/7
+926F	1392R	2	Flavobacterium psychrophilum	resolved, check	-	-	-	Flavobacterium (unnamed) (13)	0	6/6
+926F	1392R	2	Francisella tularensis	resolved	-	-	-	-	0	3/3
+926F	1392R	2	Helicobacter pylori	resolved	-	-	-	-	0	2/2
+926F	1392R	2	Klebsiella pneumoniae	covered only: freshwater	-	-	Klebsiella variicola (2)	Klebsiella (unnamed) (15)	51	8/8
+926F	1392R	2	Legionella pneumophila	resolved, check	-	-	-	Legionella (unnamed) (2)	212	3/3
+926F	1392R	2	Listeria innocua	resolved	-	-	-	-	2	6/6
+926F	1392R	2	Listeria monocytogenes	resolved	-	-	-	-	484	6/6
+926F	1392R	2	Neisseria meningitidis	resolved	-	-	-	-	0	4/4
+926F	1392R	2	Pseudomonas aeruginosa	covered only: freshwater	-	-	Pseudomonas mendocina (21); Pseudomonas oleovorans (1)	Pseudomonas (unnamed) (14)	54	4/4
+926F	1392R	2	Rickettsia prowazekii	resolved	-	-	-	-	0	1/1
+926F	1392R	2	Salmonella enterica	covered only: freshwater	-	Escherichia albertii (3)	-	-	202	7/7
+926F	1392R	2	Salmonella enterica subsp. enterica serovar Typhi	covered only: targets + freshwater	Escherichia coli; Shigella dysenteriae; Shigella flexneri; Shigella sonnei	Escherichia fergusonii (6); Escherichia marmotae (2); Escherichia ruysiae (1)	-	-	253	7/7
+926F	1392R	2	Shigella boydii	resolved	-	-	-	-	0	7/7
+926F	1392R	2	Shigella dysenteriae	covered only: targets + freshwater	Escherichia coli; Salmonella enterica subsp. enterica serovar Typhi; Shigella flexneri; Shigella sonnei	-	Escherichia fergusonii (6); Escherichia marmotae (2); Escherichia ruysiae (1)	Shigella (unnamed) (57)	0	7/7
+926F	1392R	2	Shigella flexneri	covered only: targets + freshwater	Escherichia coli; Salmonella enterica subsp. enterica serovar Typhi; Shigella dysenteriae; Shigella sonnei	-	Escherichia albertii (50); Escherichia fergusonii (4)	Shigella (unnamed) (188)	1	7/7
+926F	1392R	2	Shigella sonnei	covered only: targets + freshwater	Escherichia coli; Salmonella enterica subsp. enterica serovar Typhi; Shigella dysenteriae; Shigella flexneri	-	Escherichia albertii (50); Escherichia fergusonii (10); Escherichia marmotae (2); Escherichia ruysiae (1)	Shigella (unnamed) (245)	4	7/7
+926F	1392R	2	Staphylococcus aureus	resolved, check	-	-	-	Staphylococcus (unnamed) (1)	6	5/5
+926F	1392R	2	Staphylococcus epidermidis	resolved, check	-	-	-	Staphylococcus (unnamed) (10)	75	6/6
+926F	1392R	2	Stenotrophomonas maltophilia	covered only: freshwater	-	-	[Pseudomonas] hibiscicola (7); [Pseudomonas] geniculata (7); Stenotrophomonas riyadhensis (4); Stenotrophomonas sepilia (4); Stenotrophomonas lactitubi (3); Stenotrophomonas indicatrix (2); Stenotrophomonas lacuserhaii (1); Stenotrophomonas pavanii (1); Microcoleus anatoxicus PTRS2 (1); Stenotrophomonas pennii (1); Stenotrophomonas geniculata (1)	Stenotrophomonas (unnamed) (48)	65	4/4
+926F	1392R	2	Streptococcus equi	resolved	-	-	-	-	0	6/6
+926F	1392R	2	Streptococcus equinus	resolved	-	-	-	-	0	7/7
+926F	1392R	2	Streptococcus pneumoniae	resolved	-	-	-	-	0	4/4
+926F	1392R	2	Streptococcus suis	resolved	-	-	-	-	0	4/4
+926F	1392R	2	Vibrio cholerae	covered only: freshwater	-	-	Vibrio metoecus (12); Vibrio mimicus (9)	Vibrio (unnamed) (6)	195	10/10
+926F	1392R	2	Vibrio parahaemolyticus	covered only: freshwater	-	-	Vibrio alginolyticus (16); Vibrio chemaguriensis (1); Vibrio neocaledonicus (1)	Vibrio (unnamed) (7)	108	11/11
+926F	1392R	2	Yersinia enterocolitica	resolved	-	-	-	-	0	7/7
+926F	1392R	2	Yersinia pestis	resolved	-	-	-	-	0	6/6

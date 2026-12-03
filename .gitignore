@@ -1,0 +1,13 @@
+# Downloaded / generated data (2.9 GB; recreated by the pipeline, steps 1, 2, 4)
+data/
+
+# Too large for GitHub (30-85 MB); recreated by step 5
+results/2_offtarget_check/*_decoy_hits.tsv
+
+# temporary file of step 5
+*.reference_subset.fa
+
+# macOS / editor
+.DS_Store
+.vscode/
+__pycache__/

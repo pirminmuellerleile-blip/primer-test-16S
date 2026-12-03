@@ -1,0 +1,15 @@
+# PIPELINE SETTINGS - answer these questions before running the pipeline.
+# Used by step 3 (specificity check) and step 5 (off-target check).
+# Write your answer after the "=". Lines starting with # are explanations.
+
+# How many bases at the 3' end of each primer must match the target perfectly?
+# (The polymerase starts at the 3' end: a mismatch there usually blocks the PCR.
+#  No mismatch is allowed in these bases; 0 = no protection.)
+protected_3prime_bases = 5
+
+# How many mismatches per primer should be allowed? Several values = one block
+# of result columns per value (0 = exact match, 2 = tolerant). Example: 0 1 2
+mismatches = 0 2
+
+# Optional, rarely needed: how many bases at the 5' end must match perfectly?
+protected_5prime_bases = 0

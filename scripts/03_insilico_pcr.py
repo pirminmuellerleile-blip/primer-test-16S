@@ -1,23 +1,25 @@
 #!/usr/bin/env python3
 """SPECIFICITY CHECK, STEP 3: in silico PCR of every primer pair (obipcr) + coverage / resolution.
 
-Input   input/primers_pairs.tsv            one row per primer pair
+Input   input/settings.txt               protected 3' bases, mismatch settings (EDIT THIS)
+        input/primers_pairs.tsv            one row per primer pair
         data/16S/all_16S.fa                 from step 2
         data/taxonomy/species_bacteria.tsv  from step 1
-Output  results/<name>.tsv                  one row per primer pair
-        results/<name>_species.tsv          one row per pair x mismatch setting x species
-        results/<name>_matrix.tsv           species x primer pair overview: resolved /
-                                            covered only / no amplicon
-        results/<name>_amplicons/           amplicons per pair and setting (FASTA, primers removed)
-        results/<name>.params.txt           the settings of this run
+Output  results/1_specificity_check/
+          primer_test_results.tsv          one row per primer pair
+          primer_test_results_species.tsv  one row per pair x mismatch setting x species
+          primer_test_results_matrix.tsv   species x primer pair overview: resolved /
+                                           covered only / no amplicon
+          primer_test_results_amplicons/   amplicons per pair and setting (FASTA, primers removed)
+          settings_used.txt                the settings of this run
 
 In silico PCR: obipcr (OBITools4), run separately for every mismatch setting.
   mmN        up to N mismatches PER PRIMER (forward and reverse each)
   degenerate primer letters (Y, M, N ...) count as a match for every base they
   allow; no insertions/deletions in the primer sites
-  --strict3 N  no mismatch in the last N bases (3' end) of each primer as written
-               5'->3' (forward AND reverse); passed to obipcr as '#' marks
-  --strict5 N  the same for the first N bases (5' end)
+  protected 3' bases (input/settings.txt): no mismatch in the last N bases (3' end)
+               of each primer as written 5'->3' (forward AND reverse); passed to
+               obipcr as '#' marks. The same for the 5' end (rarely needed).
   one amplicon per 16S copy; if obipcr reports several, the one with the fewest
   mismatches is kept (ties: the shortest)
 
@@ -38,6 +40,28 @@ Columns per mismatch setting mmN (main table):
 import argparse, collections, json, os, re, shutil, statistics, subprocess, sys
 
 IUPAC = set("ACGTRYSWKMBDHVN")
+
+
+def read_settings(path="input/settings.txt"):
+    """input/settings.txt -> (mismatch settings, protected 3' bases, protected 5' bases)."""
+    if not os.path.exists(path):
+        sys.exit(f"{path} not found: it holds the pipeline settings (see README)")
+    v = {}
+    for line in open(path):
+        line = line.split("#")[0].strip()
+        if "=" in line:
+            k, _, val = line.partition("=")
+            v[k.strip()] = val.strip()
+    try:
+        mm = sorted({int(x) for x in v.get("mismatches", "0 2").replace(",", " ").split()})
+        return mm, int(v.get("protected_3prime_bases", 0)), int(v.get("protected_5prime_bases", 0))
+    except ValueError:
+        sys.exit(f"{path}: the answers must be whole numbers")
+
+
+def settings_text(mm, strict3, strict5):
+    return (f"protected_3prime_bases = {strict3}\nmismatches = {' '.join(map(str, mm))}\n"
+            f"protected_5prime_bases = {strict5}\n")
 
 
 def mark(primer, strict5, strict3):
@@ -161,14 +185,19 @@ def main():
     ap.add_argument("--ref", default="data/16S/all_16S.fa")
     ap.add_argument("--species", default="data/taxonomy/species_bacteria.tsv")
     ap.add_argument("--out", default="results/1_specificity_check/primer_test_results.tsv")
-    ap.add_argument("--mm", type=int, nargs="+", default=[0, 2], help="mismatch settings, e.g. --mm 0 1 2 3")
-    ap.add_argument("--strict3", type=int, default=0, help="no mismatches in the last N bases (3' end) of each primer")
-    ap.add_argument("--strict5", type=int, default=0, help="no mismatches in the first N bases (5' end) of each primer")
+    ap.add_argument("--settings", default="input/settings.txt")
     ap.add_argument("--max-length", type=int, default=2000, help="maximum amplicon length without primers")
+    # for testing only (normally everything comes from input/settings.txt):
+    ap.add_argument("--mm", type=int, nargs="+", help=argparse.SUPPRESS)
+    ap.add_argument("--strict3", type=int, help=argparse.SUPPRESS)
+    ap.add_argument("--strict5", type=int, help=argparse.SUPPRESS)
     a = ap.parse_args()
     if not shutil.which("obipcr"):
         sys.exit("'obipcr' not found: run 'conda activate primers' first")
-    a.mm = sorted(set(a.mm))
+    mm, s3_, s5_ = read_settings(a.settings)
+    a.mm = sorted(set(a.mm)) if a.mm else mm
+    a.strict3 = s3_ if a.strict3 is None else a.strict3
+    a.strict5 = s5_ if a.strict5 is None else a.strict5
 
     # species list (step 1) and which 16S copy belongs to which species (via TaxID)
     taxid2sp = {}
@@ -192,16 +221,15 @@ def main():
 
     pairs, has_region = read_primers(a.primers)
     print(f"{len(all_species)} species, {len(copy2sp)} 16S copies, {len(pairs)} primer pairs, mismatch settings {a.mm}"
-          + (f", 5' end: first {a.strict5} bases exact" if a.strict5 else "")
-          + (f", 3' end: last {a.strict3} bases exact" if a.strict3 else ""))
+          + f", protected 3' bases: {a.strict3}" + (f", protected 5' bases: {a.strict5}" if a.strict5 else ""))
 
     stem = os.path.splitext(a.out)[0]
     ampdir, sp_path, mx_path = stem + "_amplicons", stem + "_species.tsv", stem + "_matrix.tsv"
     matrix = collections.OrderedDict()      # column name -> {species: status}
     os.makedirs(ampdir, exist_ok=True)
-    with open(a.out + ".params.txt", "w") as fh:
-        fh.write(f"mm={' '.join(map(str, a.mm))}\nstrict5={a.strict5}\nstrict3={a.strict3}\n"
-                 f"max_length={a.max_length}\nref={a.ref}\nspecies={a.species}\nprimers={a.primers}\n")
+    with open(os.path.join(os.path.dirname(a.out) or ".", "settings_used.txt"), "w") as fh:
+        fh.write(settings_text(a.mm, a.strict3, a.strict5)
+                 + f"max_length = {a.max_length}\nref = {a.ref}\nspecies = {a.species}\nprimers = {a.primers}\n")
 
     cols = ["Primer F", "Primer rev", "Primer name F", "Primer name rev"] + (["Region"] if has_region else []) + \
            ["Amplicon length"]

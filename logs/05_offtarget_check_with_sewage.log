@@ -1,12 +1,13 @@
 44 target species, 262 target 16S copies; freshwater reference (drinking, host, sewage, surface): 142,437 sequences (bacteria 128,199, archaea 5,005, chloroplast 1,411, mitochondria 112, eukaryote 18S 7,702, host mitochondria 8)
-27F / 534R  mm0: bact 51.2%, off-target 0.3%, resolved 24 -> 23  mm2: bact 98.3%, off-target 0.9%, resolved 35 -> 33
-341F / 805R  mm0: bact 92.6%, off-target 0.5%, resolved 25 -> 19  mm2: bact 98.8%, off-target 0.5%, resolved 26 -> 20
-515F / 806R_3  mm0: bact 89.3%, off-target 0.5%, resolved 20 -> 13  mm2: bact 98.9%, off-target 2.4%, resolved 21 -> 14
-27F / 357R  mm0: bact 53.6%, off-target 0.6%, resolved 25 -> 23  mm2: bact 98.5%, off-target 0.8%, resolved 33 -> 29
-338F / 806R  mm0: bact 87.5%, off-target 0.5%, resolved 25 -> 19  mm2: bact 96.9%, off-target 0.5%, resolved 26 -> 20
-515F_2 / 806R_2  mm0: bact 8.1%, off-target 0.6%, resolved 0 -> 0  mm2: bact 98.9%, off-target 0.9%, resolved 21 -> 14
-799F / 1193R  mm0: bact 60.7%, off-target 0.0%, resolved 22 -> 13  mm2: bact 92.7%, off-target 0.2%, resolved 32 -> 19
-926F / 1392R  mm0: bact 90.6%, off-target 5.6%, resolved 32 -> 18  mm2: bact 99.0%, off-target 6.3%, resolved 37 -> 21
+settings (input/settings.txt): mismatches [0, 2], protected 3' bases: 5
+27F / 534R  mm0: bact 51.2%, off-target 0.3%, resolved 24 -> 23  mm2: bact 97.2%, off-target 0.8%, resolved 35 -> 33
+341F / 805R  mm0: bact 92.6%, off-target 0.5%, resolved 25 -> 19  mm2: bact 96.5%, off-target 0.5%, resolved 26 -> 20
+515F / 806R_3  mm0: bact 89.3%, off-target 0.5%, resolved 20 -> 13  mm2: bact 94.7%, off-target 2.4%, resolved 21 -> 14
+27F / 357R  mm0: bact 53.6%, off-target 0.6%, resolved 25 -> 23  mm2: bact 97.3%, off-target 0.7%, resolved 33 -> 29
+338F / 806R  mm0: bact 87.6%, off-target 0.5%, resolved 25 -> 19  mm2: bact 93.6%, off-target 0.5%, resolved 26 -> 20
+515F_2 / 806R_2  mm0: bact 8.1%, off-target 0.6%, resolved 0 -> 0  mm2: bact 94.8%, off-target 0.9%, resolved 21 -> 14
+799F / 1193R  mm0: bact 60.7%, off-target 0.0%, resolved 22 -> 13  mm2: bact 84.2%, off-target 0.1%, resolved 32 -> 19
+926F / 1392R  mm0: bact 90.6%, off-target 5.6%, resolved 32 -> 18  mm2: bact 98.5%, off-target 6.2%, resolved 37 -> 21
 results: results/2_offtarget_check/offtarget_with_sewage.tsv
 per target species: results/2_offtarget_check/offtarget_with_sewage_species.tsv
 overview: results/2_offtarget_check/offtarget_with_sewage_matrix.tsv

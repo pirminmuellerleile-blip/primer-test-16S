@@ -9,10 +9,12 @@ Output  results/2_offtarget_check/<name>.tsv            one row per primer pair
         results/2_offtarget_check/<name>_matrix.tsv     target species x pair overview
         results/2_offtarget_check/<name>_decoy_hits.tsv every freshwater sequence whose
                                                         amplicon equals a target's amplicon
-        <name> = offtarget [+ _with_sewage] [+ _strict3_N] [+ _strict5_N]
+        results/2_offtarget_check/settings_used.txt
+        <name> = offtarget, or offtarget_with_sewage with --sewage
 
 Same in silico PCR as the specificity check (obipcr; mmN = up to N mismatches
-per primer; degenerate letters match; --strict3/--strict5; best hit per sequence).
+per primer; degenerate letters match; protected 3' bases; best hit per sequence),
+with the settings from input/settings.txt.
 Freshwater reference = SILVA sequences from surface + drinking water (step 4)
 + host mitogenomes; --sewage adds sewage/wastewater sequences.
 
@@ -106,16 +108,13 @@ def main():
     ap.add_argument("--ref-table", default="data/offtarget/freshwater_ref.tsv")
     ap.add_argument("--sewage", action="store_true", help="include sewage / wastewater sequences")
     ap.add_argument("--no-hosts", action="store_true", help="leave out the host mitogenomes")
-    ap.add_argument("--mm", type=int, nargs="+", default=[0, 2])
-    ap.add_argument("--strict3", type=int, default=0)
-    ap.add_argument("--strict5", type=int, default=0)
+    ap.add_argument("--settings", default="input/settings.txt")
     ap.add_argument("--max-length", type=int, default=2000)
     ap.add_argument("--outdir", default="results/2_offtarget_check")
     a = ap.parse_args()
-    a.mm = sorted(set(a.mm))
+    a.mm, a.strict3, a.strict5 = s3.read_settings(a.settings)
     os.makedirs(a.outdir, exist_ok=True)
-    name = "offtarget" + ("_with_sewage" if a.sewage else "") + (f"_strict3_{a.strict3}" if a.strict3 else "") \
-        + (f"_strict5_{a.strict5}" if a.strict5 else "")
+    name = "offtarget" + ("_with_sewage" if a.sewage else "")
     stem = os.path.join(a.outdir, name)
 
     # targets: species, genus per TaxID
@@ -163,11 +162,13 @@ def main():
           f"({', '.join(sorted(cats))}): {len(meta):,} sequences "
           f"({', '.join(f'{g} {n_group[g]:,}' for g in GROUPS)})")
 
+    print(f"settings ({a.settings}): mismatches {a.mm}, protected 3' bases: {a.strict3}"
+          + (f", protected 5' bases: {a.strict5}" if a.strict5 else ""))
     pairs, has_region = s3.read_primers(a.primers)
-    with open(stem + ".params.txt", "w") as fh:
-        fh.write(f"categories={' '.join(sorted(cats))}\nmm={' '.join(map(str, a.mm))}\nstrict5={a.strict5}\n"
-                 f"strict3={a.strict3}\nevaluable=amplicon with <= {EVAL_MM} mismatches per primer\n"
-                 f"ref={a.ref}\nprimers={a.primers}\n")
+    with open(os.path.join(a.outdir, "settings_used.txt"), "w") as fh:
+        fh.write(s3.settings_text(a.mm, a.strict3, a.strict5)
+                 + f"freshwater categories = surface drinking host (offtarget*), + sewage (offtarget_with_sewage*)\n"
+                 f"evaluable = amplicon with <= {EVAL_MM} mismatches per primer\nref = {a.ref}\nprimers = {a.primers}\n")
 
     cols = ["Primer F", "Primer rev", "Primer name F", "Primer name rev", "Bacteria evaluable", "Archaea evaluable"]
     for mm in a.mm:

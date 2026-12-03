@@ -18,6 +18,7 @@ Version 3 replaces v2.1 (the long .txt notebook): scripts are real files in
 PrimerTest_VS/
 ├── README.md        this file
 ├── input/           YOUR files, the only ones you edit
+│   ├── settings.txt           the questions to answer before a run (see below)
 │   ├── species.tsv            one species name per line, header "species"
 │   ├── primers_pairs.tsv      one row per primer pair (see below)
 │   ├── habitat_keywords.tsv   what counts as freshwater in SILVA (chapter 2)
@@ -59,6 +60,20 @@ conda install -n primers -c conda-forge -c bioconda --override-channels samtools
 OBITools4 is not on bioconda; it is installed from its GitHub release (see
 "Installing OBITools4" at the end).
 
+## Before you start: settings (`input/settings.txt`)
+
+Open `input/settings.txt` and answer the questions (number after the `=`).
+Steps 3 and 5 both use these answers, so both chapters use the same rules:
+
+| Question | Setting | Current answer |
+|---|---|---|
+| How many bases at the 3' end of each primer must match perfectly? (the polymerase starts there; a mismatch there usually blocks the PCR) | `protected_3prime_bases` | **5** |
+| How many mismatches per primer should be allowed? (one block of result columns per value) | `mismatches` | **0 2** |
+| Optional: how many bases at the 5' end must match perfectly? | `protected_5prime_bases` | 0 |
+
+The settings of the last run are saved next to the results (`settings_used.txt`).
+After changing an answer, run steps 3 and 5 again.
+
 ## Running the pipeline
 
 Each step reads the output of the previous one. Run them in order:
@@ -68,7 +83,6 @@ Each step reads the output of the previous one. Run them in order:
 | 1 Specificity | 1 Species names → TaxID + taxonomy | `python scripts/01_species_to_taxonomy.py \| tee logs/01_species_to_taxonomy.log` | `data/taxonomy/` |
 | 1 Specificity | 2 One reference genome per bacterium → all 16S copies | `python scripts/02_get_16S.py \| tee logs/02_get_16S.log` | `data/16S/all_16S.fa` |
 | 1 Specificity | 3 In silico PCR + coverage/resolution | `python scripts/03_insilico_pcr.py \| tee logs/03_insilico_pcr.log` | `results/1_specificity_check/` |
-| 1 Specificity | 3b Strictness scan (primer 3' end) | `bash scripts/03b_strict3_scan.sh \| tee logs/03b_strict3_scan.log` | `results/1_specificity_check/strict3_*` |
 | 2 Off-target | 4 Freshwater reference from SILVA (download once, see below) | `python scripts/04_get_freshwater_reference.py \| tee logs/04_get_freshwater_reference.log` | `data/offtarget/` |
 | 2 Off-target | 5 Off-target + decoy check | `python scripts/05_offtarget_check.py \| tee logs/05_offtarget_check.log` | `results/2_offtarget_check/` |
 | 2 Off-target | 5 … with sewage/wastewater | `python scripts/05_offtarget_check.py --sewage \| tee logs/05_offtarget_check_with_sewage.log` | `results/2_offtarget_check/offtarget_with_sewage*` |
@@ -99,17 +113,17 @@ barrnap counts the copies independently as a check.
 
 ### Step 3: in silico PCR + coverage / resolution
 `obipcr` (OBITools4) runs every primer pair against all 16S copies, separately
-for each mismatch setting (default `--mm 0 2`).
+for each mismatch setting in `input/settings.txt`.
 - **mmN** = up to N mismatches **per primer**. Degenerate letters (Y, M, N, …)
   count as a match for every base they allow. No insertions/deletions in the
   primer sites.
+- **Protected 3' end:** no mismatch at all in the last N bases of each primer
+  (N = `protected_3prime_bases`; forward and reverse primer as written 5'→3').
+  Mismatches are only allowed further inside the primer.
 - **One amplicon per 16S copy** (the one with the fewest mismatches).
 - **Resolution** is computed on the amplicon **without primers** (exact sequence
   identity, as DADA2 ASVs see it). A species is *uniquely resolved* only if
   none of its copies shares an amplicon with another species.
-- Options: `--mm 0 1 2 3`, `--strict3 N` / `--strict5 N` (no mismatch in the last /
-  first N bases of each primer, passed to obipcr as `#` marks),
-  `--out results/1_specificity_check/<name>.tsv` (one name per setting; files are overwritten).
 
 Outputs in `results/1_specificity_check/`:
 - `primer_test_results_matrix.tsv`: **the easiest overview.** One row per
@@ -125,14 +139,7 @@ Outputs in `results/1_specificity_check/`:
   Status (resolved / unresolved / no_amplicon), Confused with, Copies amplified
   (5/7 = 5 of 7 copies), Mismatches F/R (best copy).
 - `primer_test_results_amplicons/`: the amplicons (FASTA), per pair and mm.
-
-### Step 3b: strictness scan
-Runs step 3 with the last N bases of each primer protected, for N = 5 8 9 12 25
-(change: `bash scripts/03b_strict3_scan.sh 3 5 10`). Coverage that disappears
-at small N = mismatch close to the 3' end (likely blocks the PCR); at larger N =
-mismatch further inside (usually amplifies, with lower efficiency). N ≥ primer
-length must give mm2 = mm0. Summary: `strict3_scan_summary.tsv`; species
-overview per N: `strict3_<N>_matrix.tsv`.
+- `settings_used.txt`: the settings of this run.
 
 ### Looking at the results in the terminal
 ```
@@ -193,8 +200,8 @@ it became. If something is wrong, edit `input/habitat_keywords.tsv` (one regular
 expression per line) and run step 4 again (~1 min).
 
 ### Step 5: off-target + decoy check
-Same in silico PCR as chapter 1 (obipcr, `--mm`, `--strict3`, `--strict5`),
-run on the targets AND the freshwater reference. Outputs in
+Same in silico PCR and settings as chapter 1 (`input/settings.txt`), run on the
+targets AND the freshwater reference. Outputs in
 `results/2_offtarget_check/` (`offtarget*`; `offtarget_with_sewage*` with `--sewage`):
 
 - `offtarget.tsv`, one row per pair:
@@ -248,7 +255,9 @@ Check: `cat -et input/primers_pairs.tsv` (tab = `^I`, line end = `$`).
     *Schistosoma spp.*
   - *Streptococcus bovis* = *S. equinus* at NCBI (counted once).
   - *S. enterica* serovar Typhi is kept as its own entry (below species level).
-- **2026-12-03** Chapter 1, steps 3 + 3b, 44 bacteria × 8 pairs:
+- **2026-12-03** Chapter 1, step 3, 44 bacteria × 8 pairs, 5 protected 3' bases
+  (protecting 5 bases changes no species count; only one *Y. pestis* and one
+  *E. hirae* 16S copy lose their amplicon at mm2):
 
   | Pair | Length | Covered mm0 | Resolved mm0 | Covered mm2 | Resolved mm2 |
   |---|---|---|---|---|---|
@@ -264,21 +273,26 @@ Check: `cat -et input/primers_pairs.tsv` (tab = `^I`, line end = `$`).
 - **2026-12-03** Chapter 2, SILVA 144 Ref: 9.2 M records → 76,366 surface +
   drinking water sequences (64,496 bacteria, 3,542 archaea, 1,346 chloroplast,
   93 mitochondria, 6,889 eukaryote 18S) + 66,063 sewage/wastewater + 8 host
-  mitogenomes. Results at mm2:
+  mitogenomes. Results at mm2, 5 protected 3' bases:
 
   | Pair | Bacteria coverage % | Off-target share % | 18S | Host mito | Resolved: targets only | + freshwater | + freshwater & sewage |
   |---|---|---|---|---|---|---|---|
-  | 27F / 534R | 98.4 | 1.4 | 4 | – | 35 | 35 | 33 |
-  | 341F / 805R | 98.8 | 1.0 | 22 | – | 26 | 23 | 20 |
-  | 515F / 806R_3 | 98.9 | 4.1 | 1,690 | – | 21 | 16 | 14 |
-  | 27F / 357R | 98.6 | 1.3 | 5 | – | 33 | 31 | 29 |
-  | 338F / 806R | 96.7 | 1.0 | 3 | – | 26 | 23 | 20 |
-  | 515F_2 / 806R_2 | 98.9 | 1.6 | 371 | – | 21 | 16 | 14 |
-  | 799F / 1193R | 89.9 | 0.3 | 3 | – | 32 | 22 | 19 |
-  | 926F / 1392R | 99.0 | 10.8 | 5,943 | all 8 | 37 | 25 | 21 |
+  | Pair | Bacteria coverage % | Off-target share % | 18S | Host mito | Resolved: targets only | + freshwater | + freshwater & sewage |
+  |---|---|---|---|---|---|---|---|
+  | 27F / 534R | 97.1 | 1.4 | 4 | – | 35 | 35 | 33 |
+  | 341F / 805R | 96.6 | 0.9 | 2 | – | 26 | 23 | 20 |
+  | 515F / 806R_3 | 96.2 | 4.0 | 1,594 | – | 21 | 16 | 14 |
+  | 27F / 357R | 97.3 | 1.2 | 4 | – | 33 | 31 | 29 |
+  | 338F / 806R | 93.2 | 1.0 | 3 | – | 26 | 23 | 20 |
+  | 515F_2 / 806R_2 | 96.3 | 1.6 | 367 | – | 21 | 16 | 14 |
+  | 799F / 1193R | 82.5 | 0.3 | 2 | – | 32 | 22 | 19 |
+  | 926F / 1392R | 98.4 | 10.7 | 5,860 | 8 of 8 | 37 | 25 | 21 |
 
   Validation notes: obipcr's `--json-output` mixes formats with large inputs, so
   the scripts read its FASTA output (chapter 1 results unchanged, byte for byte).
+  The earlier 3' scan (N = 5, 8, 9, 12, all) showed: 27F/534R and 27F/357R lose 14
+  targets when the last 9 bases are protected (mismatch 9 bases from the 3' end);
+  a degenerate 27F is worth testing.
   Minus-strand hits (spurious at high mismatch numbers) are ignored.
 
 ## Next steps (planned)

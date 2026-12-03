@@ -1,4 +1,4 @@
-44 species, 262 16S copies, 8 primer pairs, mismatch settings [0, 2]
+44 species, 262 16S copies, 8 primer pairs, mismatch settings [0, 2], protected 3' bases: 5
 27F / 534R  len 527 (468-546)  mm0: cov 28/44, res 24  mm2: cov 44/44, res 35
 341F / 805R  len 465 (439-467)  mm0: cov 43/44, res 25  mm2: cov 44/44, res 26
 515F / 806R_3  len 292 (291-294)  mm0: cov 43/44, res 20  mm2: cov 44/44, res 21

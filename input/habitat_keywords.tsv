@@ -1,0 +1,10 @@
+category	regex
+exclude	saline|hypersaline|brackish|marine|\bsea\b|seawater|sea water|ocean|estuar|coastal|mangrove|saltern|salt (lake|marsh|pan|pond|flat|mine)|brine|\bsoda\b|alkaline lake|intertidal|tidal|lagoon|aquarium|gulf stream
+exclude	Tyrrell|Qinghai|Chaerhan|Qarhan|Xiaochaidan|Dabusu|Chaka|Mono Lake|Great Salt Lake|Magadi|Natron|Bogoria|Elmenteita|Nakuru|Sonachi|Abijata|Shala|Sambhar|Searles|Lonar|Lake Van\b|Urmia|Aral|Kulunda|Zabuye|Dangqiong
+exclude	hot spring|hydrothermal|geotherm|thermal spring|deep-sea
+exclude	sediment|soil|\bmud\b|\bsand\b|peat
+exclude	\boil\b|petroleum|leachate|landfill|\bmines?\b|acid mine|digester|reactor
+exclude	gut|intestin|feces|faeces|fecal|faecal|stool|rumen|skin|gill|tissue|blood|larva|mosquito|sponge|coral|rhizosphere|\broots?\b|\bleaf|phyllosphere|biopsy|clinical|patient|\boral\b|saliva|sputum|urine
+sewage	sewage|sewer|wastewater|waste water|waste-water|activated sludge|sludge|effluent|septic|latrine|\bwwtp\b
+drinking	drinking|dinking water|potable|tap water|raw water|groundwater|ground water|ground-water|aquifer|well water|\bwells?\b|borehole|bore hole|water distribution|distribution system|water supply|water treatment|spring water|mineral water|bottled water|household water|water filter|water tank|cistern|rainwater|rain water
+surface	freshwater|fresh water|fresh-water|surface water|\blakes?\b|lacustrine|\brivers?\b|riverine|\bstreams?\b|\bcreeks?\b|\bbrooks?\b|\bponds?\b|reservoir|\bcanals?\b|wetland|marsh|swamp|\bbogs?\b|irrigation|limnetic|epilimnion|hypolimnion|floodplain|waterhole|waterfall|\bdams?\b

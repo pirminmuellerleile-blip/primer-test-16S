@@ -1,0 +1,137 @@
+44 species from data/taxonomy/species_bacteria.tsv
+== Acinetobacter baumannii (470)
+   GCF_009035845.1 Acinetobacter baumannii [reference]
+   6 16S copies, 0 excluded (barrnap finds 6)
+== Bacillus anthracis (1392)
+   GCF_000008445.1 Bacillus anthracis str. 'Ames Ancestor' [reference]
+   11 16S copies, 0 excluded (barrnap finds 11)
+== Bacillus cereus (1396)
+   GCF_006094295.1 Bacillus cereus ATCC 14579 [reference]
+   13 16S copies, 0 excluded (barrnap finds 13)
+== Brucella suis (29461)
+   GCF_000007505.1 Brucella suis 1330 [reference]
+   3 16S copies, 0 excluded (barrnap finds 3)
+== Enterococcus faecalis (1351)
+   GCF_022869705.1 Enterococcus faecalis [type material]
+   4 16S copies, 0 excluded (barrnap finds 4)
+== Enterococcus faecium (1352)
+   GCF_009734005.1 Enterococcus faecium [reference]
+   6 16S copies, 0 excluded (barrnap finds 6)
+== Escherichia coli (562)
+   GCF_000005845.2 Escherichia coli str. K-12 substr. MG1655 [reference]
+   7 16S copies, 0 excluded (barrnap finds 7)
+== Klebsiella pneumoniae (573)
+   GCF_000240185.1 Klebsiella pneumoniae subsp. pneumoniae HS11286 [reference]
+   8 16S copies, 0 excluded (barrnap finds 8)
+== Legionella pneumophila (446)
+   GCF_001941585.1 Legionella pneumophila [reference]
+   3 16S copies, 0 excluded (barrnap finds 3)
+== Listeria innocua (1642)
+   GCF_028596125.1 Listeria innocua [reference]
+   6 16S copies, 0 excluded (barrnap finds 6)
+== Listeria monocytogenes (1639)
+   GCF_000196035.1 Listeria monocytogenes EGD-e [reference]
+   6 16S copies, 0 excluded (barrnap finds 6)
+== Neisseria meningitidis (487)
+   GCF_022869645.1 Neisseria meningitidis [reference]
+   4 16S copies, 0 excluded (barrnap finds 4)
+== Pseudomonas aeruginosa (287)
+   GCF_000006765.1 Pseudomonas aeruginosa PAO1 [reference]
+   4 16S copies, 0 excluded (barrnap finds 4)
+== Salmonella enterica (28901)
+   GCF_000006945.2 Salmonella enterica subsp. enterica serovar Typhimurium str. LT2 [reference]
+   7 16S copies, 0 excluded (barrnap finds 7)
+== Shigella flexneri (623)
+   GCF_000006925.2 Shigella flexneri 2a str. 301 [reference]
+   7 16S copies, 0 excluded (barrnap finds 7)
+== Staphylococcus aureus (1280)
+   GCF_000013425.1 Staphylococcus aureus subsp. aureus NCTC 8325 [reference]
+   5 16S copies, 0 excluded (barrnap finds 5)
+== Staphylococcus epidermidis (1282)
+   GCF_006094375.1 Staphylococcus epidermidis [reference]
+   6 16S copies, 0 excluded (barrnap finds 6)
+== Stenotrophomonas maltophilia (40324)
+   GCF_020641395.2 Stenotrophomonas maltophilia [reference]
+   4 16S copies, 0 excluded (barrnap finds 4)
+== Streptococcus equi (1336)
+   GCF_015689395.1 Streptococcus equi subsp. zooepidemicus [reference]
+   6 16S copies, 0 excluded (barrnap finds 6)
+== Streptococcus pneumoniae (1313)
+   GCF_001457635.1 Streptococcus pneumoniae [reference]
+   4 16S copies, 0 excluded (barrnap finds 4)
+== Streptococcus suis (1307)
+   GCF_000026745.1 Streptococcus suis BM407 [reference]
+   4 16S copies, 0 excluded (barrnap finds 4)
+== Vibrio cholerae (666)
+   GCF_008369605.1 Vibrio cholerae [reference]
+   10 16S copies, 0 excluded (barrnap finds 10)
+== Yersinia pestis (632)
+   GCF_000009065.1 Yersinia pestis CO92 [reference]
+   6 16S copies, 0 excluded (barrnap finds 6)
+== Campylobacter coli (195)
+   GCF_009730395.1 Campylobacter coli [reference]
+   3 16S copies, 0 excluded (barrnap finds 3)
+== Campylobacter jejuni (197)
+   GCF_000009085.1 Campylobacter jejuni subsp. jejuni NCTC 11168 = ATCC 700819 [reference]
+   3 16S copies, 0 excluded (barrnap finds 3)
+== Clostridioides difficile (1496)
+   GCF_018885085.1 Clostridioides difficile [reference]
+   12 16S copies, 0 excluded (barrnap finds 12)
+== Shigella boydii (621)
+   GCF_016726285.1 Shigella boydii [type material]
+   7 16S copies, 0 excluded (barrnap finds 7)
+== Shigella dysenteriae (622)
+   GCF_022354085.1 Shigella dysenteriae [reference]
+   7 16S copies, 0 excluded (barrnap finds 7)
+== Shigella sonnei (624)
+   GCF_002950395.1 Shigella sonnei [reference]
+   7 16S copies, 0 excluded (barrnap finds 7)
+== Yersinia enterocolitica (630)
+   GCF_000253175.1 Yersinia enterocolitica subsp. palearctica Y11 [reference]
+   7 16S copies, 0 excluded (barrnap finds 7)
+== Burkholderia pseudomallei (28450)
+   GCF_030297255.1 Burkholderia pseudomallei [reference]
+   4 16S copies, 0 excluded (barrnap finds 4)
+== Salmonella enterica subsp. enterica serovar Typhi (90370)
+   GCF_000007545.1 Salmonella enterica subsp. enterica serovar Typhi str. Ty2 [type material]
+   7 16S copies, 0 excluded (barrnap finds 7)
+== Helicobacter pylori (210)
+   GCF_025998455.1 Helicobacter pylori [reference]
+   2 16S copies, 0 excluded (barrnap finds 2)
+== Vibrio parahaemolyticus (670)
+   GCF_000196095.1 Vibrio parahaemolyticus RIMD 2210633 [reference]
+   11 16S copies, 0 excluded (barrnap finds 11)
+== Brucella abortus (235)
+   GCF_000008145.1 Brucella abortus bv. 1 str. 9-941 [any complete]
+   3 16S copies, 0 excluded (barrnap finds 3)
+== Coxiella burnetii (777)
+   GCF_000007765.2 Coxiella burnetii RSA 493 [reference]
+   1 16S copies, 0 excluded (barrnap finds 1)
+== Francisella tularensis (263)
+   GCF_000833355.1 Francisella tularensis subsp. novicida D9876 [reference]
+   3 16S copies, 0 excluded (barrnap finds 3)
+== Rickettsia prowazekii (782)
+   GCF_000277165.1 Rickettsia prowazekii str. Chernikova [reference]
+   1 16S copies, 0 excluded (barrnap finds 1)
+== Clostridium botulinum (1491)
+   GCF_000063585.1 Clostridium botulinum A str. ATCC 3502 [reference]
+   9 16S copies, 0 excluded (barrnap finds 9)
+== Clostridium perfringens (1502)
+   GCF_016027375.1 Clostridium perfringens [reference]
+   10 16S copies, 0 excluded (barrnap finds 10)
+== Flavobacterium psychrophilum (96345)
+   GCF_000754405.1 Flavobacterium psychrophilum FPG3 [reference]
+   6 16S copies, 0 excluded (barrnap finds 6)
+== Enterococcus durans (53345)
+   GCF_002277935.1 Enterococcus durans [reference]
+   6 16S copies, 0 excluded (barrnap finds 6)
+== Enterococcus hirae (1354)
+   GCF_000271405.2 Enterococcus hirae ATCC 9790 [type material]
+   6 16S copies, 0 excluded (barrnap finds 6)
+== Streptococcus equinus (1335)
+   GCF_049393805.1 Streptococcus equinus [reference]
+   7 16S copies, 0 excluded (barrnap finds 7)
+
+262 16S copies from 44 genomes -> data/16S/all_16S.fa
+copies per species: data/16S/copies_per_species.tsv
+problems: none

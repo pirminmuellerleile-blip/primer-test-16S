@@ -1,0 +1,12 @@
+reading SILVA metadata ...
+   9,183,096 metadata rows, 142,429 freshwater records (sewage: 66,063, drinking: 21,502, surface: 54,864)
+reading SILVA sequences ...
+   142,429 freshwater sequences written
+downloading 8 host mitogenomes ...
+category	bacteria	archaea	chloroplast	mitochondria	eukaryote 18S	host mitochondria	other	total
+surface	44449	2371	1308	89	6647	0	0	54864
+drinking	20047	1171	38	4	242	0	0	21502
+sewage	63703	1463	65	19	813	0	0	66063
+host	0	0	0	0	0	8	0	8
+
+check the habitat assignment: data/offtarget/habitat_terms.tsv

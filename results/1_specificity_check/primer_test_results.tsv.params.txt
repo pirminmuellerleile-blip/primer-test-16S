@@ -1,7 +1,0 @@
-mm=0 2
-strict5=0
-strict3=0
-max_length=2000
-ref=data/16S/all_16S.fa
-species=data/taxonomy/species_bacteria.tsv
-primers=input/primers_pairs.tsv

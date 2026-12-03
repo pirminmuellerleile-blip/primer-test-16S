@@ -1,0 +1,7 @@
+protected_3prime_bases = 5
+mismatches = 0 2
+protected_5prime_bases = 0
+freshwater categories = surface drinking host (offtarget*), + sewage (offtarget_with_sewage*)
+evaluable = amplicon with <= 5 mismatches per primer
+ref = data/offtarget/freshwater_ref.fa
+primers = input/primers_pairs.tsv

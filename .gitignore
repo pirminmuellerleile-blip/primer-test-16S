@@ -11,3 +11,6 @@ results/2_offtarget_check/*_decoy_hits.tsv
 .DS_Store
 .vscode/
 __pycache__/
+
+# Excel/Word lock files
+~$*

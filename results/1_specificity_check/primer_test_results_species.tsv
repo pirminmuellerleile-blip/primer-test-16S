@@ -86,7 +86,7 @@ Primer name F	Primer name rev	Primer F	Primer rev	Mismatches	Species	Status	Conf
 27F	534R	AGAGTTTGATCCTGGCTCAG	ATTACCGCGGCTGCTGG	2	Vibrio cholerae	resolved	-	10/10	1/0
 27F	534R	AGAGTTTGATCCTGGCTCAG	ATTACCGCGGCTGCTGG	2	Vibrio parahaemolyticus	resolved	-	11/11	1/0
 27F	534R	AGAGTTTGATCCTGGCTCAG	ATTACCGCGGCTGCTGG	2	Yersinia enterocolitica	resolved	-	7/7	1/0
-27F	534R	AGAGTTTGATCCTGGCTCAG	ATTACCGCGGCTGCTGG	2	Yersinia pestis	resolved	-	6/6	1/0
+27F	534R	AGAGTTTGATCCTGGCTCAG	ATTACCGCGGCTGCTGG	2	Yersinia pestis	resolved	-	5/6	1/0
 341F	805R	CCTACGGGNGGCWGCAG	GACTACHVGGGTATCTAATCC	0	Acinetobacter baumannii	resolved	-	6/6	0/0
 341F	805R	CCTACGGGNGGCWGCAG	GACTACHVGGGTATCTAATCC	0	Bacillus anthracis	unresolved	Bacillus cereus	11/11	0/0
 341F	805R	CCTACGGGNGGCWGCAG	GACTACHVGGGTATCTAATCC	0	Bacillus cereus	unresolved	Bacillus anthracis	13/13	0/0
@@ -350,7 +350,7 @@ Primer name F	Primer name rev	Primer F	Primer rev	Mismatches	Species	Status	Conf
 27F	357R	AGAGTTTGATCCTGGCTCAG	CTGCTGCCTYCCGTA	2	Vibrio cholerae	resolved	-	10/10	1/0
 27F	357R	AGAGTTTGATCCTGGCTCAG	CTGCTGCCTYCCGTA	2	Vibrio parahaemolyticus	resolved	-	11/11	1/0
 27F	357R	AGAGTTTGATCCTGGCTCAG	CTGCTGCCTYCCGTA	2	Yersinia enterocolitica	resolved	-	7/7	1/0
-27F	357R	AGAGTTTGATCCTGGCTCAG	CTGCTGCCTYCCGTA	2	Yersinia pestis	resolved	-	6/6	1/0
+27F	357R	AGAGTTTGATCCTGGCTCAG	CTGCTGCCTYCCGTA	2	Yersinia pestis	resolved	-	5/6	1/0
 338F	806R	ACTCCTACGGGAGGCAGCA	GGACTACHVGGGTWTCTAAT	0	Acinetobacter baumannii	resolved	-	6/6	0/0
 338F	806R	ACTCCTACGGGAGGCAGCA	GGACTACHVGGGTWTCTAAT	0	Bacillus anthracis	unresolved	Bacillus cereus	11/11	0/0
 338F	806R	ACTCCTACGGGAGGCAGCA	GGACTACHVGGGTWTCTAAT	0	Bacillus cereus	unresolved	Bacillus anthracis	13/13	0/0
@@ -586,7 +586,7 @@ Primer name F	Primer name rev	Primer F	Primer rev	Mismatches	Species	Status	Conf
 799F	1193R	AACMGGATTAGATACCCKG	ACGTCATCCCCACCTTCC	2	Enterococcus durans	unresolved	Enterococcus faecium; Enterococcus hirae	6/6	0/0
 799F	1193R	AACMGGATTAGATACCCKG	ACGTCATCCCCACCTTCC	2	Enterococcus faecalis	resolved	-	4/4	0/0
 799F	1193R	AACMGGATTAGATACCCKG	ACGTCATCCCCACCTTCC	2	Enterococcus faecium	unresolved	Enterococcus durans; Enterococcus hirae	6/6	0/0
-799F	1193R	AACMGGATTAGATACCCKG	ACGTCATCCCCACCTTCC	2	Enterococcus hirae	unresolved	Enterococcus durans; Enterococcus faecium	6/6	0/0
+799F	1193R	AACMGGATTAGATACCCKG	ACGTCATCCCCACCTTCC	2	Enterococcus hirae	unresolved	Enterococcus durans; Enterococcus faecium	5/6	0/0
 799F	1193R	AACMGGATTAGATACCCKG	ACGTCATCCCCACCTTCC	2	Escherichia coli	unresolved	Shigella boydii; Shigella dysenteriae; Shigella flexneri; Shigella sonnei	7/7	0/0
 799F	1193R	AACMGGATTAGATACCCKG	ACGTCATCCCCACCTTCC	2	Flavobacterium psychrophilum	resolved	-	6/6	0/0
 799F	1193R	AACMGGATTAGATACCCKG	ACGTCATCCCCACCTTCC	2	Francisella tularensis	resolved	-	2/3	0/1

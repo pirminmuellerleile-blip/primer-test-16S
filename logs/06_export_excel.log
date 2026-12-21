@@ -1,0 +1,12 @@
+1 Results                     8 rows  <- results/1_specificity_check/primer_test_results.tsv
+1 Matrix                     46 rows  <- results/1_specificity_check/primer_test_results_matrix.tsv
+1 Species                   704 rows  <- results/1_specificity_check/primer_test_results_species.tsv
+2 Off-target                  8 rows  <- results/2_offtarget_check/offtarget.tsv
+2 Matrix                     45 rows  <- results/2_offtarget_check/offtarget_matrix.tsv
+2 Species                   704 rows  <- results/2_offtarget_check/offtarget_species.tsv
+2 Decoy hits            135,343 rows  <- results/2_offtarget_check/offtarget_decoy_hits.tsv
+2 Sewage Off-target           8 rows  <- results/2_offtarget_check/offtarget_with_sewage.tsv
+2 Sewage Matrix              45 rows  <- results/2_offtarget_check/offtarget_with_sewage_matrix.tsv
+2 Sewage Species            704 rows  <- results/2_offtarget_check/offtarget_with_sewage_species.tsv
+2 Sewage Decoy hits     386,140 rows  <- results/2_offtarget_check/offtarget_with_sewage_decoy_hits.tsv
+written: results/all_results.xlsx (29.4 MB)

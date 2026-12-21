@@ -1,0 +1,18 @@
+# Conda environment for the 16S primer-pair test.
+#   conda env create -f environment.yml
+#   conda activate primers
+#   bash scripts/install_obitools4.sh      # OBITools4 is not on bioconda
+# Versions = the ones used for the results in this repository (2026-12).
+name: primers
+channels:
+  - conda-forge
+  - bioconda
+  - nodefaults
+dependencies:
+  - python=3.13
+  - openpyxl=3.1.5            # steps 6-7 (Excel export)
+  - ncbi-datasets-cli=18.41.1 # step 1-2: taxonomy + genomes (datasets, dataformat)
+  - samtools=1.24             # step 2: cut out 16S copies
+  - barrnap=1.10.6            # step 2: independent 16S copy count (cross-check)
+  - entrez-direct=26.0        # step 4: host mitogenomes (efetch)
+  - seqkit=2.14.0             # optional: inspecting FASTA files

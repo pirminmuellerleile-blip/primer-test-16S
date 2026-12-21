@@ -5,7 +5,7 @@ settings (input/settings.txt): mismatches [0, 2], protected 3' bases: 5
 515F / 806R_3  mm0: bact 89.8%, off-target 0.9%, resolved 20 -> 15  mm2: bact 96.2%, off-target 4.0%, resolved 21 -> 16
 27F / 357R  mm0: bact 58.1%, off-target 0.9%, resolved 25 -> 24  mm2: bact 97.3%, off-target 1.2%, resolved 33 -> 31
 338F / 806R  mm0: bact 86.7%, off-target 0.9%, resolved 25 -> 22  mm2: bact 93.2%, off-target 1.0%, resolved 26 -> 23
-515F_2 / 806R_2  mm0: bact 7.8%, off-target 1.1%, resolved 0 -> 0  mm2: bact 96.3%, off-target 1.6%, resolved 21 -> 16
+515F_2 / 806R_2  mm0: bact 89.8%, off-target 1.0%, resolved 20 -> 15  mm2: bact 96.2%, off-target 4.0%, resolved 21 -> 16
 799F / 1193R  mm0: bact 59.8%, off-target 0.0%, resolved 22 -> 16  mm2: bact 82.5%, off-target 0.3%, resolved 32 -> 22
 926F / 1392R  mm0: bact 88.5%, off-target 10.0%, resolved 32 -> 22  mm2: bact 98.4%, off-target 10.7%, resolved 37 -> 25
 results: results/2_offtarget_check/offtarget.tsv

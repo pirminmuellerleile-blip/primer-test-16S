@@ -1,0 +1,10 @@
+query	status	used	taxid	ncbi_name	note
+Clostridium difficile	RENAMED	yes	1496	Clostridioides difficile	current NCBI name: Clostridioides difficile
+Nannochloropsis gaditana	RENAMED	yes	72520	Microchloropsis gaditana	current NCBI name: Microchloropsis gaditana
+Entamoeba nuttalii	NOT_FOUND	no			NCBI suggests: Entamoeba [genus, 5758]; uncultured Entamoeba [species, 1204562]; Entamoeba hartmanni [species, 110767]; unclassified Entamoeba [no-rank, 2626496]
+Plasmophora halstedii	NOT_FOUND	no			NCBI suggests: Plasmopara halstedii [species, 4781]; Streptomyces halstedii [species, 1944]; Plasmopara halstedii virus A [species, 468928]; Streptomyces halstedii subsp. scabies [subspecies, 178788]
+Leishmania sp.	NOT_FOUND	no			NCBI suggests: Leishmania [genus, 5658]; Leishmania [subgenus, 38568]
+Salmonella enterica serotype Typhi	BELOW_SPECIES	yes	90370	Salmonella enterica subsp. enterica serovar Typhi	no_rank within Salmonella enterica (taxid 28901)
+Giardia intestinales	NOT_FOUND	no			NCBI suggests: Giardia [genus, 5740]; Anceyoconcha [genus, 2876047]; Giardia duodenalis [species, 5741]; unclassified Anceyoconcha [no-rank, 2876048]
+Schistosoma spp.	ABOVE_SPECIES	no	6181	Schistosoma	rank 'genus': give a species name
+Streptococcus bovis	DUPLICATE	no	1335	Streptococcus equinus	same TaxID as 'Streptococcus equinus'

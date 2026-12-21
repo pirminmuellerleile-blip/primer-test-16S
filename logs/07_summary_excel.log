@@ -1,0 +1,10 @@
+written: results/summary.xlsx
+default ranking (Python check of the Excel formulas):
+  341F / 805R        max 467 bp  score 0.738
+  338F / 806R        max 471 bp  score 0.736
+  27F / 357R         max 369 bp  score 0.728
+  799F / 1193R       max 420 bp  score 0.669
+  515F / 806R_3      max 294 bp  score 0.600
+  515F_2 / 806R_2    max 294 bp  score 0.600
+  27F / 534R         max 546 bp  too long
+  926F / 1392R       max 505 bp  too long

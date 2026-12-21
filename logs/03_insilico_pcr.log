@@ -4,7 +4,7 @@
 515F / 806R_3  len 292 (291-294)  mm0: cov 43/44, res 20  mm2: cov 44/44, res 21
 27F / 357R  len 350 (316-369)  mm0: cov 29/44, res 25  mm2: cov 44/44, res 33
 338F / 806R  len 469 (443-471)  mm0: cov 43/44, res 25  mm2: cov 44/44, res 26
-515F_2 / 806R_2  len 292 (291-294)  mm0: cov 0/44, res 0  mm2: cov 44/44, res 21
+515F_2 / 806R_2  len 292 (291-294)  mm0: cov 43/44, res 20  mm2: cov 44/44, res 21
 799F / 1193R  len 414 (407-420)  mm0: cov 33/44, res 22  mm2: cov 44/44, res 32
 926F / 1392R  len 500 (496-505)  mm0: cov 39/44, res 32  mm2: cov 44/44, res 37
 results: results/1_specificity_check/primer_test_results.tsv
